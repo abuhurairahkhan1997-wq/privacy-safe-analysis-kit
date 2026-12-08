@@ -1,0 +1,1526 @@
+Order ID,Customer Name,Customer Email,Order Date,Region,Product Category,Units,Order Value,Repeat Customer,Notes
+ORD-001109,Jordan Hollis,customer1108@example.com,20/03/2025,South,Training,18.0,£150.12,No,Customer asked for delivery updates by email
+ORD-000666,Taylor Brook,customer665@example.com,25/08/2024,North,Hardware,10.0,£556.73,No,
+ORD-000422,Morgan Hollis,customer421@example.com,26/09/2024,South,Services,19.0,£231.15,Yes,
+ORD-000247,Riley Ashford,customer246@example.com,25/05/2024,South,Services,16.0,"£1,864.68",No,
+ORD-001460,Alex Hollis,customer1459@example.com,17/09/2024,South,Services,17.0,£205.03,No,
+ORD-000287,Jordan Brook,customer286@example.com,03/02/2024,East,Hardware,5.0,£169.75,Yes,Customer asked for delivery updates by email
+ORD-001461,Taylor Ashford,customer1460@example.com,01/05/2025,SOUTH,Services,4.0,£480.34,No,Customer asked for delivery updates by email
+ORD-001375,Alex Hollis,customer1374@example.com,26/02/2024,West,Software,4.0,£812.53,No,
+ORD-000673,Taylor Ashford,customer672@example.com,14/02/2025,north ,Software,3.0,£260.98,No,
+ORD-000070,Jamie Brook,customer69@example.com,11/04/2024,South,Hardware,15.0,£382.21,No,
+ORD-000404,Jordan Fenwick,customer403@example.com,15/01/2025,West,Services,3.0,£427.49,Yes,
+ORD-000046,Alex Hollis,customer45@example.com,04/04/2025,South,Software,9.0,£623.55,Yes,
+ORD-001082,Alex Ashford,customer1081@example.com,22/01/2024,West,Services,5.0,£829.34,No,
+ORD-000350,Alex Calder,customer349@example.com,20/05/2025,North,Services,14.0,£550.50,Yes,
+ORD-000366,Taylor Fenwick,customer365@example.com,30/12/2024,West,Hardware,19.0,£314.57,Yes,Customer asked for delivery updates by email
+ORD-001353,Alex Ashford,customer1352@example.com,09/03/2024,West,Services,3.0,£444.92,Yes,Customer asked for delivery updates by email
+ORD-000406,Sam Marlow,customer405@example.com,28/03/2024,West,Training,15.0,£108.97,Yes,
+ORD-000533,Casey Calder,customer532@example.com,30/06/2024,East,Hardware,5.0,£204.47,Yes,
+ORD-000735,Riley Brook,customer734@example.com,05/01/2024,North,Hardware,6.0,£152.63,Yes,
+ORD-000364,Riley Fenwick,customer363@example.com,14/02/2025,North,Software,18.0,£237.92,Yes,
+ORD-000334,Riley Brook,customer333@example.com,18/04/2024,West,Hardware,13.0,£291.38,Yes,
+ORD-001302,Riley Hollis,customer1301@example.com,22/01/2025,South,Software,19.0,£152.59,Yes,Customer asked for delivery updates by email
+ORD-000015,Taylor Fenwick,customer14@example.com,22/05/2025,West,Hardware,13.0,£89.67,Yes,
+ORD-000502,Jordan Hollis,customer501@example.com,23/04/2025,North,Training,4.0,£171.01,Yes,Customer asked for delivery updates by email
+ORD-001485,Taylor Brook,customer1484@example.com,26/03/2024,South,Software,1.0,£334.99,No,Customer asked for delivery updates by email
+ORD-001185,Morgan Marlow,customer1184@example.com,17/02/2025,East,Hardware,2.0,£234.14,Yes,
+ORD-001231,Sam Calder,customer1230@example.com,07/05/2024,South,Training,15.0,£520.49,Yes,
+ORD-000902,Sam Fenwick,customer901@example.com,25/09/2024,East,Training,3.0,£472.80,Yes,Customer asked for delivery updates by email
+ORD-001495,Sam Calder,customer1494@example.com,08/12/2024,South,Hardware,19.0,£642.26,Yes,
+ORD-000679,Taylor Marlow,customer678@example.com,23/04/2024,South,Services,12.0,£298.76,No,
+ORD-000269,Riley Brook,customer268@example.com,14/04/2025,North,Hardware,19.0,£869.47,No,
+ORD-001210,Jamie Marlow,customer1209@example.com,07/01/2025,South,Hardware,10.0,£254.27,No,
+ORD-001284,Morgan Brook,customer1283@example.com,19/05/2024,South,Training,3.0,£98.63,Yes,Customer asked for delivery updates by email
+ORD-000182,Casey Hollis,customer181@example.com,23/06/2024,West,Hardware,7.0,£509.14,No,
+ORD-001188,Casey Calder,customer1187@example.com,18/04/2025,East,Hardware,13.0,£365.42,No,
+ORD-000077,Taylor Marlow,customer76@example.com,15/12/2024,South,Software,10.0,£34.98,Yes,
+ORD-000184,Jamie Fenwick,customer183@example.com,25/01/2025,South,Services,9.0,£776.51,No,
+ORD-001098,Riley Calder,customer1097@example.com,04/04/2025,West,Training,10.0,£187.70,No,Customer asked for delivery updates by email
+ORD-000777,Jamie Calder,customer776@example.com,15/04/2024,South,Software,14.0,£284.58,Yes,
+ORD-000264,Morgan Ashford,customer263@example.com,11/01/2024,East,Services,5.0,£289.85,Yes,
+ORD-000399,Taylor Marlow,customer398@example.com,17/12/2024,South,Hardware,9.0,£55.04,Yes,
+ORD-000862,Jamie Fenwick,customer861@example.com,20/03/2025,South,Services,,£141.94,No,
+ORD-001350,Jamie Fenwick,customer1349@example.com,14/07/2024,West,Hardware,9.0,£158.18,No,
+ORD-001040,Morgan Ashford,customer1039@example.com,22/10/2024,West,Services,1.0,£129.18,No,Customer asked for delivery updates by email
+ORD-000477,Riley Hollis,customer476@example.com,10/07/2024,West,Software,13.0,£145.40,Yes,
+ORD-000746,Jordan Brook,customer745@example.com,06/05/2025,North,Hardware,19.0,£211.53,Yes,Customer asked for delivery updates by email
+ORD-001293,Casey Fenwick,customer1292@example.com,05/04/2024,South,Hardware,13.0,£733.63,No,
+ORD-000143,Riley Calder,customer142@example.com,12/11/2024,South,Training,14.0,£470.26,Yes,
+ORD-001165,Alex Ashford,customer1164@example.com,16/05/2024,North,Services,2.0,£791.52,No,
+ORD-001243,Morgan Calder,customer1242@example.com,02/01/2024,unknown,Training,3.0,£500.79,Yes,
+ORD-000200,Riley Fenwick,customer199@example.com,17/04/2025,West,Training,3.0,£168.25,No,
+ORD-000138,Sam Fenwick,customer137@example.com,06/09/2024,West,Software,12.0,£290.68,Yes,Customer asked for delivery updates by email
+ORD-001063,Riley Marlow,customer1062@example.com,05/09/2024,South,Hardware,19.0,£265.93,Yes,Customer asked for delivery updates by email
+ORD-001134,Taylor Fenwick,customer1133@example.com,23/12/2024,East,Software,4.0,£130.19,No,
+ORD-000240,Casey Marlow,customer239@example.com,20/01/2025,South,Software,10.0,£246.49,Yes,Customer asked for delivery updates by email
+ORD-000249,Casey Hollis,customer248@example.com,10/02/2025,East,Hardware,2.0,£326.81,Yes,Customer asked for delivery updates by email
+ORD-000288,Casey Fenwick,customer287@example.com,17/10/2024,South,Services,5.0,£127.13,No,
+ORD-000076,Riley Marlow,customer75@example.com,22/01/2025,East,Training,10.0,"£1,710.25",No,
+ORD-000716,Taylor Brook,customer715@example.com,29/02/2024,North,Hardware,7.0,£969.48,Yes,
+ORD-000551,Taylor Calder,customer550@example.com,07/08/2024,north ,Hardware,9.0,£297.63,No,
+ORD-001300,Taylor Marlow,customer1299@example.com,15/05/2025,West,Training,18.0,£147.65,Yes,
+ORD-000953,Taylor Hollis,customer952@example.com,14/08/2024,East,Training,17.0,£261.99,No,Customer asked for delivery updates by email
+ORD-000904,Casey Hollis,customer903@example.com,19/03/2024,South,Hardware,9.0,£110.50,Yes,Customer asked for delivery updates by email
+ORD-000198,Taylor Brook,customer197@example.com,30/04/2024,East,Services,18.0,£92.27,No,
+ORD-000625,Casey Hollis,customer624@example.com,23/02/2025,East,Services,5.0,£357.77,No,
+ORD-000836,Jordan Ashford,customer835@example.com,13/05/2025,unknown,Training,5.0,£343.57,No,
+ORD-000653,Jamie Hollis,customer652@example.com,18/11/2024,East,Software,16.0,£124.88,Yes,Customer asked for delivery updates by email
+ORD-001323,Sam Ashford,customer1322@example.com,27/09/2024,South,Hardware,8.0,£712.93,No,
+ORD-000504,Sam Calder,customer503@example.com,25/05/2025,South,Hardware,12.0,£492.47,Yes,Customer asked for delivery updates by email
+ORD-000513,Morgan Ashford,customer512@example.com,12/02/2025,East,Services,18.0,£192.38,No,
+ORD-001389,Sam Hollis,customer1388@example.com,15/10/2024,SOUTH,Hardware,7.0,£811.08,Yes,
+ORD-000782,Riley Calder,customer781@example.com,18/11/2024,West,Services,17.0,£367.70,Yes,
+ORD-001124,Jordan Fenwick,customer1123@example.com,14/12/2024,East,Training,11.0,"£1,195.53",No,
+ORD-001313,Morgan Ashford,customer1312@example.com,24/03/2025,South,Software,6.0,£37.97,Yes,
+ORD-001151,Taylor Calder,customer1150@example.com,29/09/2024,West,Hardware,9.0,£116.40,No,
+ORD-000495,Jamie Hollis,customer494@example.com,08/05/2025,North,Services,5.0,£832.55,No,Customer asked for delivery updates by email
+ORD-001140,Jordan Fenwick,customer1139@example.com,16/04/2024,North,Hardware,18.0,£118.17,No,
+ORD-000565,Alex Brook,customer564@example.com,11/01/2025,North,Services,5.0,£179.46,No,Customer asked for delivery updates by email
+ORD-000499,Morgan Calder,customer498@example.com,28/10/2024,North,Software,11.0,£706.11,Yes,Customer asked for delivery updates by email
+ORD-000146,Casey Marlow,customer145@example.com,18/02/2025,South,Software,,£33.87,No,
+ORD-000922,Jamie Brook,customer921@example.com,17/07/2024,North,Services,12.0,£477.76,No,
+ORD-000473,Riley Marlow,customer472@example.com,23/09/2024,East,Software,4.0,£852.05,Yes,Customer asked for delivery updates by email
+ORD-000158,Morgan Calder,customer157@example.com,31/05/2025,SOUTH,Software,3.0,£183.14,No,Customer asked for delivery updates by email
+ORD-000205,Riley Fenwick,customer204@example.com,04/04/2025,West,Services,6.0,£94.12,Yes,
+ORD-001438,Morgan Calder,customer1437@example.com,16/09/2024,West,Software,5.0,£516.71,Yes,
+ORD-001037,Jordan Ashford,customer1036@example.com,01/05/2024,East,Training,11.0,£124.16,No,
+ORD-000412,Riley Fenwick,customer411@example.com,29/01/2025,North,Software,16.0,£855.25,Yes,
+ORD-000929,Morgan Marlow,customer928@example.com,31/05/2024,North,Software,6.0,£279.78,Yes,Customer asked for delivery updates by email
+ORD-001286,Taylor Marlow,customer1285@example.com,10/01/2025,north ,Hardware,17.0,"£1,393.61",No,
+ORD-001422,Jamie Calder,customer1421@example.com,07/06/2024,South,Software,,£283.83,No,
+ORD-000548,Jamie Calder,customer547@example.com,30/11/2024,South,Software,2.0,£290.43,No,Customer asked for delivery updates by email
+ORD-000692,Taylor Ashford,customer691@example.com,11/07/2024,West,Hardware,14.0,£402.18,Yes,
+ORD-000437,Jamie Calder,customer436@example.com,12/01/2025,South,Training,16.0,£187.79,No,Customer asked for delivery updates by email
+ORD-001172,Jordan Hollis,customer1171@example.com,05/05/2025,East,Hardware,18.0,£96.82,Yes,
+ORD-001441,Taylor Brook,customer1440@example.com,05/03/2024,West,Hardware,2.0,£79.61,No,
+ORD-000676,Riley Hollis,customer675@example.com,13/05/2024,East,Software,,£378.59,Yes,
+ORD-001412,Taylor Hollis,customer1411@example.com,22/02/2025,North,Hardware,,"£1,459.31",No,Customer asked for delivery updates by email
+ORD-001304,Taylor Fenwick,customer1303@example.com,01/02/2025,South,Training,9.0,£135.94,Yes,
+ORD-000835,Riley Brook,customer834@example.com,14/06/2025,South,Training,11.0,£390.86,No,
+ORD-001429,Morgan Ashford,customer1428@example.com,29/05/2025,West,Services,15.0,£241.02,Yes,Customer asked for delivery updates by email
+ORD-000828,Morgan Brook,customer827@example.com,26/10/2024,North,Software,14.0,£302.58,Yes,
+ORD-000273,Alex Calder,customer272@example.com,17/02/2024,West,Software,2.0,£339.86,Yes,
+ORD-000072,Alex Brook,customer71@example.com,05/06/2025,South,Services,18.0,£142.98,No,Customer asked for delivery updates by email
+ORD-001328,Alex Ashford,customer1327@example.com,08/03/2025,East,Hardware,17.0,£520.71,Yes,
+ORD-000884,Riley Brook,customer883@example.com,23/02/2025,North,Software,,£457.66,No,
+ORD-001137,Taylor Brook,customer1136@example.com,11/01/2024,SOUTH,Services,15.0,£106.22,Yes,
+ORD-000969,Jamie Brook,customer968@example.com,17/03/2024,North,Software,10.0,£386.63,No,
+ORD-000144,Jamie Marlow,customer143@example.com,30/06/2024,South,Services,11.0,£286.61,Yes,Customer asked for delivery updates by email
+ORD-001471,Taylor Ashford,customer1470@example.com,21/06/2025,South,Services,11.0,£101.84,No,
+ORD-000069,Taylor Marlow,customer68@example.com,23/02/2024,West,Training,9.0,£161.96,No,
+ORD-000059,Morgan Marlow,customer58@example.com,05/10/2024,North,Hardware,13.0,£560.93,Yes,
+ORD-000279,Alex Hollis,customer278@example.com,03/03/2025,North,Training,3.0,£537.64,Yes,
+ORD-000482,Casey Brook,customer481@example.com,23/12/2024,West,Training,9.0,£59.30,Yes,
+ORD-001183,Riley Calder,customer1182@example.com,30/08/2024,South,Training,4.0,£316.41,Yes,
+ORD-000949,Jamie Fenwick,customer948@example.com,08/04/2024,West,Training,11.0,£55.12,Yes,
+ORD-000505,Riley Hollis,customer504@example.com,14/04/2024,North,Services,10.0,£73.45,No,
+ORD-001447,Taylor Ashford,customer1446@example.com,31/07/2024,unknown,Hardware,15.0,£186.54,Yes,Customer asked for delivery updates by email
+ORD-001340,Alex Hollis,customer1339@example.com,02/06/2025,North,Training,,£619.27,No,
+ORD-000926,Riley Brook,customer925@example.com,05/04/2024,North,Services,12.0,£474.16,Yes,
+ORD-000923,Jordan Fenwick,customer922@example.com,04/12/2024,North,Software,13.0,£293.04,Yes,Customer asked for delivery updates by email
+ORD-001478,Sam Hollis,customer1477@example.com,02/03/2025,unknown,Training,9.0,£278.24,Yes,
+ORD-000725,Taylor Brook,customer724@example.com,13/12/2024,North,Training,19.0,£106.61,Yes,
+ORD-000783,Riley Ashford,customer782@example.com,14/02/2025,South,Services,13.0,£166.91,No,
+ORD-000758,Riley Brook,customer757@example.com,29/06/2024,South,Services,12.0,£110.10,Yes,
+ORD-000660,Morgan Ashford,customer659@example.com,08/10/2024,South,Software,12.0,£322.82,No,
+ORD-000419,Taylor Hollis,customer418@example.com,01/07/2024,East,Services,9.0,£232.16,No,
+ORD-000737,Jamie Fenwick,customer736@example.com,10/10/2024,South,Training,15.0,£248.09,Yes,
+ORD-000489,Riley Marlow,customer488@example.com,09/04/2025,West,Training,10.0,£477.28,No,
+ORD-001203,Alex Brook,customer1202@example.com,01/02/2025,South,Services,15.0,£75.35,Yes,Customer asked for delivery updates by email
+ORD-000591,Riley Hollis,customer590@example.com,21/06/2024,West,Services,14.0,£103.87,No,
+ORD-000697,Sam Marlow,customer696@example.com,23/04/2024,South,Software,12.0,£276.69,No,
+ORD-001230,Riley Marlow,customer1229@example.com,26/03/2025,West,Training,6.0,£847.92,Yes,
+ORD-001148,Riley Fenwick,customer1147@example.com,29/08/2024,North,Services,15.0,£300.62,No,
+ORD-000454,Jordan Hollis,customer453@example.com,17/06/2024,East,Training,7.0,£285.72,Yes,
+ORD-000932,Riley Brook,customer931@example.com,28/03/2024,East,Software,3.0,£227.36,No,Customer asked for delivery updates by email
+ORD-001332,Taylor Calder,customer1331@example.com,11/05/2024,North,Software,13.0,£648.82,No,
+ORD-000102,Alex Fenwick,customer101@example.com,12/03/2025,West,Software,15.0,£280.50,Yes,
+ORD-001135,Sam Marlow,customer1134@example.com,14/08/2024,South,Training,7.0,£63.32,No,
+ORD-000942,Casey Calder,customer941@example.com,17/12/2024,unknown,Training,7.0,£650.32,Yes,
+ORD-001038,Casey Brook,customer1037@example.com,17/11/2024,North,Services,11.0,£474.71,No,Customer asked for delivery updates by email
+ORD-001453,Taylor Ashford,customer1452@example.com,10/03/2025,South,Services,,"£1,910.34",Yes,
+ORD-000815,Casey Calder,customer814@example.com,02/02/2024,East,Training,15.0,£132.50,Yes,Customer asked for delivery updates by email
+ORD-001465,Jamie Marlow,customer1464@example.com,09/08/2024,North,Software,12.0,£271.98,Yes,
+ORD-000543,Morgan Fenwick,customer542@example.com,23/04/2024,East,Services,19.0,"£1,269.36",No,
+ORD-001105,Riley Brook,customer1104@example.com,09/11/2024,North,Training,15.0,£113.19,No,
+ORD-000729,Casey Ashford,customer728@example.com,07/04/2025,North,Services,6.0,£84.56,No,
+ORD-000757,Jamie Ashford,customer756@example.com,16/03/2025,north ,Software,8.0,£142.77,No,
+ORD-000066,Jordan Brook,customer65@example.com,06/01/2025,East,Hardware,11.0,£95.84,No,Customer asked for delivery updates by email
+ORD-001057,Riley Fenwick,customer1056@example.com,13/12/2024,South,Hardware,3.0,£205.60,No,Customer asked for delivery updates by email
+ORD-001354,Jordan Fenwick,customer1353@example.com,17/02/2024,West,Hardware,6.0,£74.19,Yes,
+ORD-000509,Jordan Brook,customer508@example.com,29/05/2025,West,Hardware,2.0,£34.58,No,
+ORD-001225,Sam Fenwick,customer1224@example.com,13/10/2024,North,Software,14.0,£162.76,No,
+ORD-000881,Casey Marlow,customer880@example.com,05/08/2024,North,Training,2.0,£249.92,Yes,Customer asked for delivery updates by email
+ORD-000488,Sam Fenwick,customer487@example.com,20/05/2025,South,Services,1.0,£216.16,No,
+ORD-000319,Riley Ashford,customer318@example.com,20/07/2024,East,Training,15.0,£313.44,Yes,Customer asked for delivery updates by email
+ORD-000558,Sam Ashford,customer557@example.com,16/02/2024,North,Training,17.0,£256.19,Yes,
+ORD-001177,Sam Ashford,customer1176@example.com,27/02/2024,West,Services,17.0,£194.83,Yes,Customer asked for delivery updates by email
+ORD-001245,Sam Fenwick,customer1244@example.com,08/04/2025,South,Software,3.0,£196.31,No,Customer asked for delivery updates by email
+ORD-000456,Taylor Calder,customer455@example.com,09/05/2024,North,Services,12.0,£88.62,Yes,
+ORD-001121,Alex Hollis,customer1120@example.com,02/11/2024,East,Software,8.0,£159.09,No,
+ORD-000336,Riley Brook,customer335@example.com,07/01/2024,West,Services,13.0,£77.70,Yes,
+ORD-000793,Taylor Marlow,customer792@example.com,08/02/2024,South,Services,18.0,£228.48,Yes,Customer asked for delivery updates by email
+ORD-000706,Taylor Brook,customer705@example.com,11/12/2024,West,Services,9.0,£249.10,No,
+ORD-000580,Jamie Brook,customer579@example.com,18/06/2025,East,Training,10.0,£556.49,No,
+ORD-000554,Riley Ashford,customer553@example.com,24/05/2025,North,Services,1.0,£416.35,Yes,Customer asked for delivery updates by email
+ORD-000775,Taylor Brook,customer774@example.com,05/01/2025,SOUTH,Services,3.0,£316.22,Yes,Customer asked for delivery updates by email
+ORD-001229,Taylor Marlow,customer1228@example.com,13/06/2024,East,Hardware,19.0,£389.39,Yes,Customer asked for delivery updates by email
+ORD-000607,Jordan Brook,customer606@example.com,11/07/2024,North,Services,19.0,£235.87,No,
+ORD-000371,Jordan Ashford,customer370@example.com,06/02/2024,SOUTH,Services,7.0,£117.48,No,
+ORD-000047,Taylor Ashford,customer46@example.com,01/04/2025,West,Hardware,1.0,£182.47,No,
+ORD-001251,Sam Marlow,customer1250@example.com,14/04/2024,South,Hardware,,£168.36,Yes,
+ORD-001322,Taylor Calder,customer1321@example.com,30/01/2025,East,Hardware,19.0,"£1,075.94",Yes,
+ORD-000453,Alex Hollis,customer452@example.com,20/01/2025,East,Training,8.0,£670.67,No,
+ORD-001286,Taylor Marlow,customer1285@example.com,10/01/2025,north ,Hardware,17.0,"£1,393.61",No,
+ORD-001489,Casey Marlow,customer1488@example.com,10/03/2024,South,Training,3.0,£599.35,No,
+ORD-001153,Taylor Fenwick,customer1152@example.com,09/03/2025,West,Hardware,6.0,£354.33,No,Customer asked for delivery updates by email
+ORD-000550,Alex Ashford,customer549@example.com,08/07/2024,West,Services,3.0,£176.41,Yes,
+ORD-000227,Taylor Fenwick,customer226@example.com,24/03/2024,East,Training,7.0,£262.46,No,
+ORD-001392,Alex Brook,customer1391@example.com,27/03/2024,East,Software,2.0,£137.26,No,Customer asked for delivery updates by email
+ORD-000799,Taylor Hollis,customer798@example.com,07/04/2024,East,Hardware,2.0,£34.55,No,
+ORD-000772,Morgan Marlow,customer771@example.com,02/11/2024,South,Services,12.0,£562.67,Yes,
+ORD-001450,Morgan Fenwick,customer1449@example.com,16/06/2025,South,Hardware,6.0,£266.88,No,
+ORD-000174,Alex Brook,customer173@example.com,25/03/2025,South,Services,,£130.57,No,
+ORD-000557,Riley Marlow,customer556@example.com,12/04/2025,SOUTH,Software,4.0,£72.12,No,
+ORD-000845,Casey Calder,customer844@example.com,04/02/2025,East,Training,3.0,£540.75,Yes,
+ORD-001242,Jamie Ashford,customer1241@example.com,25/09/2024,North,Software,8.0,£603.44,No,
+ORD-001184,Alex Fenwick,customer1183@example.com,05/06/2024,South,Training,14.0,£100.76,No,Customer asked for delivery updates by email
+ORD-001174,Taylor Marlow,customer1173@example.com,18/06/2025,West,Services,17.0,£266.19,Yes,
+ORD-000274,Sam Marlow,customer273@example.com,12/12/2024,South,Services,10.0,£298.06,No,Customer asked for delivery updates by email
+ORD-001488,Morgan Hollis,customer1487@example.com,17/01/2025,North,Training,17.0,"£2,589.78",Yes,Customer asked for delivery updates by email
+ORD-001253,Jamie Fenwick,customer1252@example.com,10/07/2024,SOUTH,Hardware,12.0,£465.92,No,
+ORD-001366,Riley Hollis,customer1365@example.com,09/06/2024,East,Software,4.0,£398.96,No,
+ORD-001083,Alex Marlow,customer1082@example.com,17/06/2025,North,Software,9.0,£449.26,No,Customer asked for delivery updates by email
+ORD-000930,Jamie Marlow,customer929@example.com,04/05/2024,South,Software,18.0,£105.97,Yes,
+ORD-000541,Riley Marlow,customer540@example.com,12/05/2025,North,Hardware,11.0,£824.14,Yes,
+ORD-000306,Sam Calder,customer305@example.com,06/02/2024,West,Services,18.0,£210.14,No,
+ORD-001446,Jamie Marlow,customer1445@example.com,04/02/2024,East,Training,,£178.37,Yes,
+ORD-001029,Morgan Marlow,customer1028@example.com,16/11/2024,South,Software,10.0,£254.47,Yes,
+ORD-000231,Jordan Brook,customer230@example.com,26/01/2025,West,Hardware,7.0,£80.95,No,
+ORD-000115,Jordan Ashford,customer114@example.com,30/08/2024,West,Hardware,12.0,"£2,802.79",Yes,
+ORD-000333,Jamie Hollis,customer332@example.com,09/06/2024,north ,Training,2.0,£357.76,Yes,
+ORD-000124,Jamie Fenwick,customer123@example.com,10/06/2024,West,Hardware,17.0,£227.82,No,
+ORD-001131,Jordan Brook,customer1130@example.com,01/05/2024,West,Training,19.0,£215.71,No,
+ORD-000702,Casey Hollis,customer701@example.com,26/07/2024,North,Hardware,19.0,£35.11,No,
+ORD-001095,Jamie Brook,customer1094@example.com,13/06/2025,East,Hardware,19.0,£61.55,Yes,
+ORD-000797,Jamie Calder,customer796@example.com,25/05/2024,South,Services,4.0,£377.93,Yes,
+ORD-000018,Riley Hollis,customer17@example.com,03/01/2025,West,Hardware,19.0,£96.89,No,
+ORD-001182,Riley Brook,customer1181@example.com,17/12/2024,north ,Training,6.0,£242.59,No,
+ORD-000309,Taylor Ashford,customer308@example.com,09/12/2024,SOUTH,Training,5.0,£989.40,Yes,Customer asked for delivery updates by email
+ORD-001377,Sam Fenwick,customer1376@example.com,20/01/2024,East,Software,3.0,£51.66,No,
+ORD-000480,Alex Brook,customer479@example.com,20/04/2024,East,Services,13.0,£294.35,Yes,
+ORD-000485,Morgan Calder,customer484@example.com,06/03/2024,South,Hardware,7.0,£75.07,Yes,
+ORD-001431,Alex Marlow,customer1430@example.com,03/05/2024,East,Software,18.0,£188.09,No,Customer asked for delivery updates by email
+ORD-000641,Jamie Brook,customer640@example.com,27/04/2024,South,Hardware,7.0,£125.45,Yes,
+ORD-000536,Riley Brook,customer535@example.com,18/07/2024,East,Hardware,6.0,£204.21,Yes,Customer asked for delivery updates by email
+ORD-001195,Riley Brook,customer1194@example.com,20/04/2024,West,Software,11.0,£114.60,No,
+ORD-001045,Morgan Fenwick,customer1044@example.com,18/05/2024,North,Services,18.0,£575.48,No,Customer asked for delivery updates by email
+ORD-000594,Jamie Fenwick,customer593@example.com,21/02/2024,East,Software,19.0,£69.03,Yes,Customer asked for delivery updates by email
+ORD-001055,Jamie Marlow,customer1054@example.com,22/01/2025,South,Training,13.0,£860.92,Yes,
+ORD-000034,Alex Brook,customer33@example.com,08/12/2024,North,Software,18.0,£505.54,No,Customer asked for delivery updates by email
+ORD-000337,Riley Hollis,customer336@example.com,11/06/2025,West,Software,17.0,£58.30,Yes,
+ORD-000599,Jordan Hollis,customer598@example.com,05/04/2024,unknown,Hardware,11.0,£127.88,Yes,
+ORD-000503,Taylor Hollis,customer502@example.com,16/10/2024,East,Software,8.0,£93.38,No,Customer asked for delivery updates by email
+ORD-001413,Morgan Hollis,customer1412@example.com,08/07/2024,SOUTH,Services,14.0,£150.36,Yes,Customer asked for delivery updates by email
+ORD-001343,Alex Calder,customer1342@example.com,30/11/2024,West,Software,15.0,£517.49,Yes,
+ORD-000370,Taylor Brook,customer369@example.com,03/05/2024,North,Services,,£395.08,No,Customer asked for delivery updates by email
+ORD-000420,Taylor Brook,customer419@example.com,12/11/2024,North,Software,11.0,£123.22,No,
+ORD-000875,Jamie Calder,customer874@example.com,20/12/2024,South,Software,2.0,£170.83,Yes,
+ORD-000820,Alex Calder,customer819@example.com,12/12/2024,unknown,Software,10.0,£78.07,Yes,
+ORD-001456,Jamie Calder,customer1455@example.com,20/10/2024,East,Hardware,1.0,"£1,137.69",No,
+ORD-000804,Jordan Calder,customer803@example.com,14/02/2025,West,Software,12.0,£930.48,No,Customer asked for delivery updates by email
+ORD-000053,Alex Ashford,customer52@example.com,29/10/2024,West,Training,13.0,£369.70,Yes,
+ORD-001246,Alex Hollis,customer1245@example.com,23/12/2024,East,Hardware,13.0,£347.82,No,Customer asked for delivery updates by email
+ORD-000357,Morgan Marlow,customer356@example.com,30/01/2025,West,Services,2.0,£158.25,No,
+ORD-000664,Casey Ashford,customer663@example.com,15/02/2024,South,Services,8.0,£532.00,Yes,
+ORD-001008,Morgan Ashford,customer1007@example.com,28/01/2025,South,Training,4.0,£79.39,Yes,
+ORD-001493,Morgan Calder,customer1492@example.com,26/07/2024,North,Training,2.0,"£1,810.94",Yes,
+ORD-001269,Taylor Calder,customer1268@example.com,27/12/2024,South,Hardware,4.0,£133.03,Yes,
+ORD-000242,Sam Brook,customer241@example.com,10/02/2025,South,Training,14.0,£100.62,Yes,Customer asked for delivery updates by email
+ORD-001267,Taylor Hollis,customer1266@example.com,25/03/2024,north ,Software,16.0,£164.00,No,
+ORD-000800,Riley Hollis,customer799@example.com,26/09/2024,East,Software,4.0,£225.63,Yes,Customer asked for delivery updates by email
+ORD-001015,Casey Ashford,customer1014@example.com,13/09/2024,North,Training,16.0,£85.07,Yes,
+ORD-000764,Taylor Ashford,customer763@example.com,28/06/2024,East,Services,1.0,£212.24,No,
+ORD-000094,Riley Fenwick,customer93@example.com,14/07/2024,South,Hardware,13.0,£326.87,No,Customer asked for delivery updates by email
+ORD-001027,Taylor Hollis,customer1026@example.com,21/03/2024,North,Training,8.0,£181.35,No,
+ORD-001241,Alex Ashford,customer1240@example.com,09/01/2024,South,Software,18.0,£64.84,Yes,
+ORD-001092,Jamie Fenwick,customer1091@example.com,06/05/2024,North,Services,1.0,£93.10,No,
+ORD-000576,Jordan Ashford,customer575@example.com,24/01/2024,South,Services,15.0,£104.53,No,
+ORD-000463,Jamie Fenwick,customer462@example.com,09/01/2025,West,Hardware,11.0,£238.46,Yes,
+ORD-000465,Sam Hollis,customer464@example.com,01/09/2024,South,Hardware,10.0,£313.37,Yes,
+ORD-000281,Riley Hollis,customer280@example.com,19/06/2025,SOUTH,Hardware,14.0,£176.78,No,
+ORD-000162,Jordan Marlow,customer161@example.com,06/06/2025,South,Training,3.0,£129.96,Yes,Customer asked for delivery updates by email
+ORD-001009,Jordan Ashford,customer1008@example.com,23/08/2024,South,Services,16.0,£754.94,No,Customer asked for delivery updates by email
+ORD-001192,Jamie Fenwick,customer1191@example.com,16/09/2024,South,Hardware,15.0,£386.17,No,
+ORD-001317,Sam Calder,customer1316@example.com,09/10/2024,North,Hardware,11.0,£116.21,No,
+ORD-001221,Jordan Hollis,customer1220@example.com,22/04/2025,South,Hardware,15.0,£142.49,Yes,
+ORD-000113,Jamie Ashford,customer112@example.com,19/05/2025,South,Software,10.0,£132.10,Yes,
+ORD-001157,Jordan Fenwick,customer1156@example.com,04/01/2025,North,Services,1.0,£78.98,No,
+ORD-000110,Jamie Fenwick,customer109@example.com,19/10/2024,North,Software,6.0,£430.51,No,Customer asked for delivery updates by email
+ORD-000650,Jordan Marlow,customer649@example.com,28/03/2025,South,Hardware,4.0,£388.28,Yes,
+ORD-000736,Sam Calder,customer735@example.com,22/03/2025,South,Hardware,16.0,£40.10,Yes,Customer asked for delivery updates by email
+ORD-000189,Jordan Brook,customer188@example.com,17/02/2024,East,Services,16.0,£139.49,No,
+ORD-001318,Taylor Brook,customer1317@example.com,24/03/2025,North,Services,8.0,£601.42,Yes,
+ORD-001227,Riley Marlow,customer1226@example.com,09/09/2024,North,Services,4.0,£135.69,No,
+ORD-000386,Jamie Calder,customer385@example.com,05/06/2024,North,Hardware,5.0,£73.79,No,Customer asked for delivery updates by email
+ORD-001487,Taylor Marlow,customer1486@example.com,09/08/2024,East,Software,13.0,£271.05,Yes,
+ORD-000308,Jordan Calder,customer307@example.com,25/05/2025,North,Services,2.0,"£2,236.78",No,Customer asked for delivery updates by email
+ORD-000682,Taylor Fenwick,customer681@example.com,27/04/2025,South,Hardware,15.0,£61.18,Yes,
+ORD-000353,Taylor Ashford,customer352@example.com,23/03/2024,South,Software,2.0,£998.01,Yes,Customer asked for delivery updates by email
+ORD-000019,Casey Fenwick,customer18@example.com,13/04/2025,East,Services,4.0,£140.24,Yes,Customer asked for delivery updates by email
+ORD-000388,Alex Hollis,customer387@example.com,20/06/2025,unknown,Hardware,8.0,£145.84,Yes,
+ORD-000527,Sam Brook,customer526@example.com,13/06/2025,North,Training,14.0,£648.78,Yes,
+ORD-001307,Casey Ashford,customer1306@example.com,11/01/2024,South,Software,10.0,£219.25,Yes,
+ORD-000705,Jamie Fenwick,customer704@example.com,24/02/2025,East,Software,5.0,£601.21,No,
+ORD-000691,Jamie Brook,customer690@example.com,25/01/2025,South,Software,6.0,£101.46,No,
+ORD-000933,Riley Marlow,customer932@example.com,26/02/2025,North,Services,18.0,£137.19,Yes,Customer asked for delivery updates by email
+ORD-000795,Riley Ashford,customer794@example.com,01/01/2025,West,Software,3.0,£257.73,Yes,Customer asked for delivery updates by email
+ORD-001161,Casey Hollis,customer1160@example.com,12/05/2024,North,Software,19.0,£185.52,Yes,
+ORD-001291,Sam Fenwick,customer1290@example.com,23/06/2025,South,Services,14.0,£235.97,Yes,
+ORD-000312,Alex Calder,customer311@example.com,27/05/2024,South,Services,6.0,£126.93,No,
+ORD-000284,Sam Fenwick,customer283@example.com,06/09/2024,North,Software,16.0,£84.11,No,
+ORD-000458,Jordan Calder,customer457@example.com,20/07/2024,West,Hardware,19.0,£233.30,Yes,
+ORD-000257,Morgan Ashford,customer256@example.com,01/11/2024,SOUTH,Training,17.0,£95.05,Yes,
+ORD-000213,Sam Ashford,customer212@example.com,18/11/2024,West,Training,2.0,£88.15,No,Customer asked for delivery updates by email
+ORD-000260,Jamie Brook,customer259@example.com,05/03/2024,SOUTH,Services,5.0,£303.34,Yes,Customer asked for delivery updates by email
+ORD-000585,Jordan Ashford,customer584@example.com,25/09/2024,unknown,Services,1.0,£159.15,No,
+ORD-000493,Jordan Marlow,customer492@example.com,18/06/2024,North,Hardware,,£366.10,No,Customer asked for delivery updates by email
+ORD-000871,Riley Brook,customer870@example.com,17/11/2024,East,Services,13.0,£384.83,No,
+ORD-000236,Jordan Ashford,customer235@example.com,04/10/2024,East,Hardware,2.0,£69.23,Yes,
+ORD-000368,Jamie Hollis,customer367@example.com,10/01/2024,East,Software,15.0,£234.27,Yes,
+ORD-001349,Jordan Ashford,customer1348@example.com,02/04/2024,South,Software,15.0,"£1,131.15",No,
+ORD-000449,Alex Fenwick,customer448@example.com,15/10/2024,East,Services,5.0,£490.21,Yes,Customer asked for delivery updates by email
+ORD-001388,Riley Ashford,customer1387@example.com,12/04/2025,West,Software,18.0,£123.06,No,
+ORD-000022,Riley Ashford,customer21@example.com,09/06/2024,North,Hardware,5.0,£42.74,No,
+ORD-001435,Casey Fenwick,customer1434@example.com,16/06/2024,West,Hardware,16.0,£200.22,Yes,
+ORD-000545,Taylor Hollis,customer544@example.com,15/05/2025,North,Training,13.0,£84.19,Yes,
+ORD-000827,Morgan Brook,customer826@example.com,23/04/2024,South,Hardware,6.0,£141.15,Yes,Customer asked for delivery updates by email
+ORD-000695,Sam Ashford,customer694@example.com,25/08/2024,East,Software,4.0,"£1,254.64",Yes,
+ORD-001248,Riley Fenwick,customer1247@example.com,26/04/2024,North,Software,2.0,£185.10,Yes,
+ORD-000071,Alex Hollis,customer70@example.com,11/04/2025,North,Training,2.0,£929.59,Yes,
+ORD-001368,Jordan Fenwick,customer1367@example.com,22/05/2025,West,Services,10.0,£500.33,Yes,
+ORD-000789,Casey Ashford,customer788@example.com,23/06/2025,West,Software,4.0,£402.21,Yes,
+ORD-000683,Sam Calder,customer682@example.com,21/01/2025,West,Software,11.0,£178.61,Yes,
+ORD-001004,Taylor Fenwick,customer1003@example.com,22/09/2024,South,Software,11.0,£392.27,Yes,Customer asked for delivery updates by email
+ORD-000021,Taylor Brook,customer20@example.com,29/03/2024,unknown,Services,8.0,£44.16,Yes,
+ORD-000601,Casey Marlow,customer600@example.com,16/02/2025,North,Software,17.0,£644.06,Yes,Customer asked for delivery updates by email
+ORD-000721,Sam Ashford,customer720@example.com,02/01/2024,West,Services,,£105.56,No,
+ORD-001122,Riley Ashford,customer1121@example.com,03/03/2024,East,Services,18.0,£113.42,Yes,
+ORD-001218,Jamie Marlow,customer1217@example.com,09/12/2024,unknown,Training,,"£1,010.93",No,Customer asked for delivery updates by email
+ORD-001331,Morgan Hollis,customer1330@example.com,16/01/2024,South,Training,2.0,£154.45,Yes,Customer asked for delivery updates by email
+ORD-001106,Jordan Marlow,customer1105@example.com,11/01/2024,West,Hardware,4.0,£398.38,No,
+ORD-000526,Jamie Fenwick,customer525@example.com,08/01/2024,West,Hardware,14.0,£204.53,No,
+ORD-000129,Alex Brook,customer128@example.com,19/06/2025,West,Services,7.0,£509.64,No,
+ORD-000809,Sam Calder,customer808@example.com,03/07/2024,SOUTH,Services,18.0,£285.55,Yes,
+ORD-000085,Taylor Marlow,customer84@example.com,03/01/2025,West,Hardware,9.0,£770.56,No,
+ORD-001212,Morgan Ashford,customer1211@example.com,30/06/2024,South,Training,7.0,£292.17,No,
+ORD-000927,Sam Hollis,customer926@example.com,16/07/2024,North,Services,3.0,£150.32,Yes,
+ORD-000613,Taylor Marlow,customer612@example.com,12/06/2025,South,Hardware,5.0,£331.09,Yes,Customer asked for delivery updates by email
+ORD-000342,Taylor Brook,customer341@example.com,17/10/2024,North,Services,1.0,£63.71,No,
+ORD-000324,Jamie Hollis,customer323@example.com,15/07/2024,West,Hardware,14.0,£294.12,Yes,Customer asked for delivery updates by email
+ORD-001062,Riley Brook,customer1061@example.com,17/02/2025,North,Software,10.0,£262.58,Yes,
+ORD-000092,Jamie Marlow,customer91@example.com,22/06/2024,North,Hardware,18.0,£63.32,Yes,
+ORD-000774,Alex Hollis,customer773@example.com,02/06/2024,North,Services,1.0,£324.50,Yes,
+ORD-001329,Alex Hollis,customer1328@example.com,02/03/2024,West,Training,4.0,£504.69,No,
+ORD-000882,Sam Fenwick,customer881@example.com,27/07/2024,north ,Training,14.0,"£1,727.72",No,
+ORD-000665,Riley Calder,customer664@example.com,30/09/2024,North,Training,18.0,£158.98,Yes,
+ORD-000008,Taylor Hollis,customer7@example.com,07/04/2024,East,Training,8.0,£198.90,No,
+ORD-001096,Casey Fenwick,customer1095@example.com,23/06/2024,South,Services,18.0,£534.37,Yes,Customer asked for delivery updates by email
+ORD-000945,Sam Ashford,customer944@example.com,30/07/2024,South,Hardware,6.0,£147.46,Yes,
+ORD-000858,Alex Marlow,customer857@example.com,04/04/2025,South,Hardware,5.0,£165.50,No,Customer asked for delivery updates by email
+ORD-001091,Casey Brook,customer1090@example.com,18/05/2024,West,Services,3.0,£865.09,Yes,Customer asked for delivery updates by email
+ORD-000182,Casey Hollis,customer181@example.com,23/06/2024,West,Hardware,7.0,£509.14,No,
+ORD-000432,Jamie Ashford,customer431@example.com,20/09/2024,East,Services,12.0,£75.05,No,
+ORD-000103,Casey Calder,customer102@example.com,24/04/2024,North,Services,3.0,£68.49,No,Customer asked for delivery updates by email
+ORD-001261,Taylor Hollis,customer1260@example.com,12/02/2025,East,Services,1.0,£600.11,No,
+ORD-000995,Taylor Marlow,customer994@example.com,05/08/2024,North,Training,11.0,£292.53,No,Customer asked for delivery updates by email
+ORD-001373,Jamie Ashford,customer1372@example.com,12/11/2024,South,Software,19.0,£93.96,No,
+ORD-000048,Sam Fenwick,customer47@example.com,03/12/2024,South,Software,,£270.61,Yes,Customer asked for delivery updates by email
+ORD-000355,Riley Ashford,customer354@example.com,08/01/2025,East,Training,13.0,£147.45,Yes,Customer asked for delivery updates by email
+ORD-000186,Jordan Ashford,customer185@example.com,04/01/2024,North,Services,13.0,£741.29,Yes,Customer asked for delivery updates by email
+ORD-000172,Sam Fenwick,customer171@example.com,02/01/2024,West,Training,18.0,£154.08,Yes,Customer asked for delivery updates by email
+ORD-000401,Jamie Brook,customer400@example.com,22/06/2025,South,Services,1.0,£271.44,Yes,
+ORD-000733,Taylor Marlow,customer732@example.com,22/10/2024,North,Training,18.0,£189.84,No,
+ORD-000860,Riley Ashford,customer859@example.com,25/05/2024,South,Hardware,9.0,£287.52,Yes,Customer asked for delivery updates by email
+ORD-000825,Taylor Hollis,customer824@example.com,21/08/2024,South,Software,6.0,£218.87,Yes,
+ORD-000062,Taylor Fenwick,customer61@example.com,04/08/2024,South,Training,13.0,£67.79,Yes,
+ORD-000808,Taylor Brook,customer807@example.com,06/12/2024,East,Hardware,19.0,£234.82,Yes,
+ORD-000738,Morgan Hollis,customer737@example.com,17/10/2024,East,Software,7.0,£224.45,Yes,
+ORD-001415,Casey Hollis,customer1414@example.com,28/04/2025,South,Services,4.0,£153.75,No,
+ORD-000668,Jamie Marlow,customer667@example.com,23/01/2025,West,Training,13.0,£317.23,Yes,
+ORD-000286,Riley Brook,customer285@example.com,02/04/2024,West,Hardware,9.0,£45.90,No,Customer asked for delivery updates by email
+ORD-000195,Alex Ashford,customer194@example.com,25/07/2024,East,Hardware,6.0,£163.67,No,
+ORD-000964,Morgan Brook,customer963@example.com,30/09/2024,North,Training,18.0,£162.39,No,Customer asked for delivery updates by email
+ORD-000846,Riley Fenwick,customer845@example.com,08/06/2024,north ,Software,6.0,£102.87,Yes,
+ORD-000952,Alex Brook,customer951@example.com,28/08/2024,East,Training,13.0,£641.86,No,
+ORD-001234,Alex Marlow,customer1233@example.com,07/11/2024,East,Training,18.0,£447.71,No,
+ORD-000572,Casey Ashford,customer571@example.com,03/07/2024,West,Hardware,3.0,£646.84,Yes,Customer asked for delivery updates by email
+ORD-001468,Riley Ashford,customer1467@example.com,27/01/2024,North,Training,14.0,£133.87,No,
+ORD-001164,Morgan Brook,customer1163@example.com,08/10/2024,West,Hardware,13.0,£225.57,Yes,Customer asked for delivery updates by email
+ORD-001272,Taylor Marlow,customer1271@example.com,07/12/2024,North,Training,18.0,£66.27,Yes,Customer asked for delivery updates by email
+ORD-001222,Morgan Ashford,customer1221@example.com,05/02/2024,West,Hardware,12.0,£380.08,Yes,Customer asked for delivery updates by email
+ORD-000654,Taylor Brook,customer653@example.com,18/01/2025,South,Software,4.0,£293.07,No,
+ORD-001358,Sam Calder,customer1357@example.com,21/02/2025,South,Services,13.0,£251.18,Yes,Customer asked for delivery updates by email
+ORD-000418,Casey Calder,customer417@example.com,20/02/2024,West,Training,4.0,£686.54,Yes,Customer asked for delivery updates by email
+ORD-001257,Morgan Calder,customer1256@example.com,20/10/2024,West,Training,3.0,£366.14,Yes,
+ORD-000612,Casey Hollis,customer611@example.com,10/05/2024,West,Software,14.0,£105.13,Yes,Customer asked for delivery updates by email
+ORD-000663,Sam Brook,customer662@example.com,15/07/2024,North,Services,,£388.98,Yes,Customer asked for delivery updates by email
+ORD-000872,Morgan Ashford,customer871@example.com,20/04/2025,North,Services,4.0,£305.10,No,
+ORD-000128,Jamie Calder,customer127@example.com,08/04/2025,South,Services,5.0,£516.47,Yes,Customer asked for delivery updates by email
+ORD-000403,Morgan Ashford,customer402@example.com,23/02/2025,North,Training,5.0,£217.98,No,
+ORD-000362,Jordan Fenwick,customer361@example.com,26/02/2025,South,Software,18.0,£426.44,No,
+ORD-000744,Riley Ashford,customer743@example.com,09/01/2025,South,Training,5.0,£55.83,No,
+ORD-000170,Sam Marlow,customer169@example.com,20/07/2024,north ,Training,,£289.82,Yes,
+ORD-001494,Alex Brook,customer1493@example.com,08/06/2025,north ,Hardware,16.0,£365.07,Yes,Customer asked for delivery updates by email
+ORD-000120,Riley Hollis,customer119@example.com,14/01/2024,West,Hardware,15.0,£172.97,Yes,
+ORD-000994,Alex Marlow,customer993@example.com,28/04/2024,West,Hardware,14.0,£592.81,No,
+ORD-000997,Casey Hollis,customer996@example.com,28/08/2024,East,Training,17.0,£245.72,No,
+ORD-001298,Jordan Hollis,customer1297@example.com,15/09/2024,South,Hardware,7.0,£380.05,No,
+ORD-001143,Alex Fenwick,customer1142@example.com,03/06/2025,West,Training,3.0,£128.37,No,Customer asked for delivery updates by email
+ORD-000103,Casey Calder,customer102@example.com,24/04/2024,North,Services,3.0,£68.49,No,Customer asked for delivery updates by email
+ORD-001497,Morgan Ashford,customer1496@example.com,16/05/2024,East,Hardware,12.0,£441.09,No,
+ORD-001408,Morgan Brook,customer1407@example.com,23/02/2024,South,Services,6.0,£944.45,Yes,
+ORD-000471,Jamie Ashford,customer470@example.com,25/12/2024,East,Hardware,1.0,£154.86,Yes,
+ORD-000201,Casey Hollis,customer200@example.com,28/01/2025,North,Services,6.0,£121.13,No,
+ORD-001311,Sam Brook,customer1310@example.com,17/10/2024,West,Software,13.0,£207.37,No,Customer asked for delivery updates by email
+ORD-000250,Morgan Calder,customer249@example.com,24/01/2025,West,Training,19.0,£94.90,Yes,Customer asked for delivery updates by email
+ORD-000378,Casey Fenwick,customer377@example.com,30/08/2024,North,Services,13.0,£272.92,Yes,
+ORD-000316,Alex Hollis,customer315@example.com,06/10/2024,North,Services,6.0,£111.58,No,
+ORD-000147,Alex Ashford,customer146@example.com,02/02/2025,North,Hardware,,"£1,493.99",No,
+ORD-000466,Riley Calder,customer465@example.com,05/04/2025,South,Software,12.0,£77.87,No,Customer asked for delivery updates by email
+ORD-000745,Taylor Hollis,customer744@example.com,19/09/2024,South,Training,2.0,£339.42,No,
+ORD-001401,Sam Calder,customer1400@example.com,01/05/2025,South,Hardware,10.0,£75.15,No,Customer asked for delivery updates by email
+ORD-001449,Riley Marlow,customer1448@example.com,20/04/2025,North,Software,1.0,£395.88,No,
+ORD-000142,Morgan Fenwick,customer141@example.com,16/09/2024,East,Hardware,14.0,£158.25,No,
+ORD-000712,Morgan Ashford,customer711@example.com,23/11/2024,South,Hardware,18.0,£95.27,No,
+ORD-001168,Jordan Marlow,customer1167@example.com,19/05/2025,South,Software,11.0,"£2,762.62",Yes,
+ORD-000730,Morgan Brook,customer729@example.com,19/03/2025,East,Software,5.0,£254.85,Yes,Customer asked for delivery updates by email
+ORD-000356,Sam Brook,customer355@example.com,20/07/2024,West,Software,,£131.08,Yes,
+ORD-001047,Morgan Ashford,customer1046@example.com,20/02/2024,South,Services,1.0,£779.74,Yes,Customer asked for delivery updates by email
+ORD-000336,Riley Brook,customer335@example.com,07/01/2024,West,Services,13.0,£77.70,Yes,
+ORD-000068,Riley Ashford,customer67@example.com,31/08/2024,West,Training,11.0,£210.72,No,
+ORD-001490,Alex Hollis,customer1489@example.com,31/01/2025,South,Hardware,17.0,£625.62,Yes,
+ORD-001482,Taylor Calder,customer1481@example.com,17/11/2024,North,Software,9.0,£556.07,Yes,Customer asked for delivery updates by email
+ORD-001059,Casey Fenwick,customer1058@example.com,07/12/2024,unknown,Training,16.0,£173.14,Yes,
+ORD-000083,Sam Fenwick,customer82@example.com,18/12/2024,SOUTH,Training,17.0,£329.77,Yes,
+ORD-000326,Jordan Ashford,customer325@example.com,25/02/2025,East,Training,16.0,£496.27,No,
+ORD-001214,Casey Marlow,customer1213@example.com,29/09/2024,West,Training,9.0,£67.49,Yes,
+ORD-001024,Jamie Calder,customer1023@example.com,26/02/2025,North,Hardware,,"£1,421.19",Yes,
+ORD-000016,Morgan Fenwick,customer15@example.com,20/06/2025,North,Training,10.0,£283.62,Yes,
+ORD-000159,Casey Brook,customer158@example.com,05/12/2024,West,Software,16.0,"£1,654.51",No,
+ORD-001149,Morgan Ashford,customer1148@example.com,30/12/2024,East,Training,9.0,£238.61,Yes,Customer asked for delivery updates by email
+ORD-000864,Jordan Calder,customer863@example.com,12/05/2024,East,Software,11.0,£463.42,Yes,
+ORD-001457,Sam Marlow,customer1456@example.com,30/08/2024,North,Training,2.0,£125.36,No,
+ORD-000619,Alex Hollis,customer618@example.com,16/11/2024,East,Services,11.0,£81.07,Yes,
+ORD-000561,Jamie Calder,customer560@example.com,30/01/2024,South,Training,2.0,£762.75,Yes,
+ORD-001155,Morgan Calder,customer1154@example.com,20/04/2025,East,Hardware,2.0,£603.96,Yes,
+ORD-001159,Sam Hollis,customer1158@example.com,31/03/2025,SOUTH,Training,5.0,£91.52,No,
+ORD-001197,Morgan Brook,customer1196@example.com,04/01/2025,North,Services,11.0,£726.27,No,
+ORD-001296,Alex Marlow,customer1295@example.com,21/07/2024,South,Software,4.0,£578.49,Yes,
+ORD-000740,Casey Ashford,customer739@example.com,27/01/2024,North,Training,12.0,£54.69,No,Customer asked for delivery updates by email
+ORD-001342,Morgan Fenwick,customer1341@example.com,05/07/2024,East,Hardware,10.0,£71.70,No,
+ORD-000497,Sam Marlow,customer496@example.com,07/02/2025,unknown,Training,11.0,£224.52,Yes,
+ORD-000604,Morgan Ashford,customer603@example.com,26/10/2024,South,Hardware,13.0,£561.01,Yes,
+ORD-000847,Riley Fenwick,customer846@example.com,03/03/2025,South,Hardware,5.0,£301.62,Yes,
+ORD-000100,Jamie Ashford,customer99@example.com,25/02/2024,East,Training,13.0,£449.08,No,
+ORD-000329,Alex Ashford,customer328@example.com,06/11/2024,South,Hardware,9.0,£179.88,Yes,
+ORD-000469,Jamie Calder,customer468@example.com,10/01/2025,South,Hardware,12.0,£194.56,No,
+ORD-001330,Jordan Brook,customer1329@example.com,17/03/2024,North,Hardware,9.0,£262.79,No,
+ORD-000084,Alex Brook,customer83@example.com,04/02/2024,north ,Hardware,15.0,"£1,200.09",No,
+ORD-000003,Morgan Hollis,customer2@example.com,16/06/2024,East,Software,16.0,£284.20,Yes,Customer asked for delivery updates by email
+ORD-001179,Casey Calder,customer1178@example.com,13/04/2025,West,Services,19.0,£25.76,No,
+ORD-001481,Taylor Ashford,customer1480@example.com,22/04/2024,North,Services,3.0,£882.59,Yes,
+ORD-001085,Taylor Ashford,customer1084@example.com,14/06/2024,SOUTH,Services,,£71.99,No,
+ORD-001281,Jordan Brook,customer1280@example.com,31/03/2024,North,Training,19.0,£180.68,Yes,
+ORD-001123,Jordan Marlow,customer1122@example.com,24/12/2024,West,Hardware,14.0,£600.98,No,Customer asked for delivery updates by email
+ORD-000583,Sam Ashford,customer582@example.com,13/02/2025,East,Services,6.0,£436.77,Yes,
+ORD-000216,Jordan Brook,customer215@example.com,07/08/2024,West,Services,6.0,£94.62,Yes,
+ORD-001265,Riley Marlow,customer1264@example.com,22/05/2025,SOUTH,Software,,£133.36,Yes,Customer asked for delivery updates by email
+ORD-000478,Jordan Fenwick,customer477@example.com,07/02/2024,North,Hardware,4.0,£423.10,Yes,
+ORD-001477,Alex Calder,customer1476@example.com,11/07/2024,North,Software,13.0,£218.85,No,
+ORD-000081,Morgan Brook,customer80@example.com,07/06/2025,North,Software,12.0,£197.42,Yes,
+ORD-001019,Alex Calder,customer1018@example.com,01/04/2024,West,Training,,£227.45,Yes,Customer asked for delivery updates by email
+ORD-000038,Taylor Ashford,customer37@example.com,03/07/2024,North,Training,9.0,£138.49,Yes,
+ORD-001433,Riley Hollis,customer1432@example.com,14/08/2024,north ,Software,19.0,£60.24,Yes,
+ORD-000506,Casey Calder,customer505@example.com,03/05/2025,North,Services,19.0,£681.62,No,
+ORD-000542,Jordan Fenwick,customer541@example.com,25/06/2024,North,Hardware,,£353.72,Yes,
+ORD-000620,Alex Hollis,customer619@example.com,24/04/2025,North,Hardware,,£85.91,No,Customer asked for delivery updates by email
+ORD-000392,Jordan Marlow,customer391@example.com,26/01/2024,North,Services,9.0,£343.52,Yes,
+ORD-000183,Casey Marlow,customer182@example.com,15/11/2024,North,Software,5.0,"£1,341.37",No,
+ORD-000375,Sam Brook,customer374@example.com,11/06/2024,East,Hardware,,£154.47,No,
+ORD-000520,Jordan Fenwick,customer519@example.com,05/01/2024,West,Software,4.0,£211.23,No,Customer asked for delivery updates by email
+ORD-001002,Jordan Marlow,customer1001@example.com,05/05/2024,East,Training,9.0,£478.47,No,
+ORD-000609,Morgan Marlow,customer608@example.com,28/10/2024,North,Software,14.0,£453.36,Yes,Customer asked for delivery updates by email
+ORD-000067,Alex Calder,customer66@example.com,02/10/2024,East,Services,14.0,£251.17,No,
+ORD-000996,Sam Marlow,customer995@example.com,05/04/2025,North,Software,4.0,£38.23,No,
+ORD-000718,Casey Fenwick,customer717@example.com,19/06/2025,South,Training,19.0,£384.08,No,Customer asked for delivery updates by email
+ORD-001206,Jamie Marlow,customer1205@example.com,09/03/2024,West,Hardware,18.0,£53.87,Yes,Customer asked for delivery updates by email
+ORD-000408,Taylor Hollis,customer407@example.com,21/04/2025,South,Hardware,3.0,"£1,543.02",Yes,
+ORD-000874,Sam Marlow,customer873@example.com,19/04/2025,East,Hardware,8.0,£182.71,Yes,
+ORD-001417,Casey Calder,customer1416@example.com,18/12/2024,East,Training,,£177.47,Yes,
+ORD-001187,Sam Ashford,customer1186@example.com,11/04/2025,East,Training,6.0,£623.05,No,
+ORD-000173,Taylor Fenwick,customer172@example.com,18/08/2024,South,Training,11.0,£141.05,No,Customer asked for delivery updates by email
+ORD-000581,Alex Marlow,customer580@example.com,10/04/2024,North,Training,17.0,£142.51,No,
+ORD-001280,Jamie Brook,customer1279@example.com,18/09/2024,South,Software,15.0,£15.75,Yes,
+ORD-000331,Morgan Fenwick,customer330@example.com,08/08/2024,South,Services,7.0,£138.79,No,Customer asked for delivery updates by email
+ORD-000811,Taylor Marlow,customer810@example.com,25/08/2024,South,Services,9.0,£219.08,Yes,
+ORD-000285,Jamie Hollis,customer284@example.com,09/07/2024,West,Training,4.0,£225.61,Yes,
+ORD-000979,Morgan Brook,customer978@example.com,19/05/2025,East,Hardware,5.0,£454.86,Yes,
+ORD-001250,Morgan Brook,customer1249@example.com,14/01/2024,North,Training,16.0,£308.12,Yes,
+ORD-001198,Sam Marlow,customer1197@example.com,24/02/2025,north ,Software,11.0,£288.43,Yes,
+ORD-001240,Casey Hollis,customer1239@example.com,27/06/2024,East,Training,18.0,£52.31,Yes,Customer asked for delivery updates by email
+ORD-001259,Casey Hollis,customer1258@example.com,11/10/2024,SOUTH,Training,18.0,£771.01,Yes,Customer asked for delivery updates by email
+ORD-000233,Jordan Marlow,customer232@example.com,19/03/2024,North,Services,15.0,£114.42,No,
+ORD-000686,Taylor Brook,customer685@example.com,28/06/2024,West,Services,6.0,£154.44,No,
+ORD-000569,Sam Calder,customer568@example.com,03/03/2024,East,Services,3.0,£396.30,No,Customer asked for delivery updates by email
+ORD-000749,Taylor Marlow,customer748@example.com,29/08/2024,South,Hardware,16.0,£75.79,No,
+ORD-001068,Morgan Brook,customer1067@example.com,22/06/2025,North,Hardware,16.0,£169.90,Yes,Customer asked for delivery updates by email
+ORD-000626,Taylor Ashford,customer625@example.com,21/09/2024,East,Software,,£251.42,No,
+ORD-001090,Morgan Calder,customer1089@example.com,13/07/2024,West,Software,16.0,£60.28,No,
+ORD-000931,Jamie Brook,customer930@example.com,30/10/2024,East,Hardware,6.0,£284.40,Yes,
+ORD-000573,Morgan Marlow,customer572@example.com,01/01/2024,South,Software,3.0,£236.69,No,
+ORD-000628,Morgan Ashford,customer627@example.com,31/05/2024,South,Software,1.0,£569.95,No,
+ORD-000955,Taylor Hollis,customer954@example.com,30/03/2024,North,Hardware,12.0,£275.37,No,Customer asked for delivery updates by email
+ORD-000722,Riley Hollis,customer721@example.com,21/01/2024,West,Hardware,5.0,£99.86,Yes,
+ORD-001500,Morgan Hollis,customer1499@example.com,03/01/2025,South,Training,16.0,£387.92,Yes,Customer asked for delivery updates by email
+ORD-001125,Morgan Marlow,customer1124@example.com,26/03/2024,South,Training,2.0,£167.34,Yes,Customer asked for delivery updates by email
+ORD-000652,Sam Brook,customer651@example.com,10/06/2025,unknown,Software,16.0,£64.33,Yes,Customer asked for delivery updates by email
+ORD-000271,Taylor Fenwick,customer270@example.com,29/06/2024,South,Software,12.0,£247.82,Yes,
+ORD-000615,Jordan Ashford,customer614@example.com,01/08/2024,West,Services,1.0,£380.70,No,
+ORD-000461,Taylor Calder,customer460@example.com,04/03/2025,South,Training,,£69.01,Yes,
+ORD-000574,Sam Marlow,customer573@example.com,15/04/2024,East,Training,11.0,£154.26,Yes,Customer asked for delivery updates by email
+ORD-000689,Jamie Calder,customer688@example.com,09/06/2025,East,Training,7.0,£382.61,No,
+ORD-001228,Riley Brook,customer1227@example.com,05/02/2025,North,Hardware,17.0,£69.04,Yes,Customer asked for delivery updates by email
+ORD-000061,Taylor Fenwick,customer60@example.com,13/04/2025,North,Software,13.0,"£1,200.23",Yes,
+ORD-000202,Taylor Fenwick,customer201@example.com,14/02/2025,West,Hardware,19.0,£338.57,No,
+ORD-000266,Casey Ashford,customer265@example.com,20/12/2024,North,Hardware,13.0,£199.26,No,Customer asked for delivery updates by email
+ORD-000790,Riley Brook,customer789@example.com,24/05/2024,North,Software,1.0,£126.08,No,
+ORD-000700,Riley Brook,customer699@example.com,29/04/2025,unknown,Training,12.0,£209.45,Yes,
+ORD-000400,Riley Fenwick,customer399@example.com,29/03/2025,North,Software,16.0,£351.42,Yes,
+ORD-001028,Taylor Brook,customer1027@example.com,06/03/2025,South,Software,19.0,£114.41,No,
+ORD-000280,Morgan Hollis,customer279@example.com,14/04/2024,West,Software,8.0,£509.79,No,Customer asked for delivery updates by email
+ORD-000302,Sam Brook,customer301@example.com,31/01/2025,East,Services,,£141.75,No,
+ORD-000796,Taylor Fenwick,customer795@example.com,16/02/2024,North,Services,6.0,£407.62,Yes,
+ORD-000916,Casey Ashford,customer915@example.com,07/05/2025,South,Software,13.0,£57.24,Yes,
+ORD-001132,Jamie Brook,customer1131@example.com,27/09/2024,unknown,Training,17.0,£228.25,Yes,
+ORD-000029,Riley Fenwick,customer28@example.com,08/08/2024,West,Hardware,1.0,£433.09,No,Customer asked for delivery updates by email
+ORD-000130,Taylor Calder,customer129@example.com,07/03/2025,West,Hardware,1.0,£140.56,Yes,
+ORD-000241,Jamie Calder,customer240@example.com,25/07/2024,South,Services,12.0,£93.02,Yes,
+ORD-000102,Alex Fenwick,customer101@example.com,12/03/2025,West,Software,15.0,£280.50,Yes,
+ORD-000667,Jordan Hollis,customer666@example.com,16/12/2024,South,Hardware,3.0,£88.49,Yes,
+ORD-000889,Casey Fenwick,customer888@example.com,16/06/2024,North,Services,12.0,£282.86,Yes,
+ORD-001274,Casey Calder,customer1273@example.com,21/07/2024,South,Software,2.0,£160.52,Yes,
+ORD-000917,Sam Marlow,customer916@example.com,31/03/2025,West,Hardware,5.0,£134.56,Yes,
+ORD-000530,Riley Brook,customer529@example.com,11/02/2024,South,Software,8.0,£897.99,No,Customer asked for delivery updates by email
+ORD-000452,Riley Fenwick,customer451@example.com,11/10/2024,West,Services,19.0,£84.83,No,
+ORD-000867,Taylor Ashford,customer866@example.com,31/12/2024,West,Software,8.0,£121.67,Yes,
+ORD-000127,Sam Brook,customer126@example.com,11/05/2024,North,Software,4.0,£154.08,Yes,
+ORD-000962,Sam Fenwick,customer961@example.com,19/11/2024,South,Services,2.0,£243.97,Yes,
+ORD-000348,Jordan Marlow,customer347@example.com,01/05/2025,North,Software,2.0,£96.73,Yes,Customer asked for delivery updates by email
+ORD-001117,Morgan Ashford,customer1116@example.com,09/06/2024,North,Training,3.0,£505.81,Yes,Customer asked for delivery updates by email
+ORD-000117,Casey Hollis,customer116@example.com,15/12/2024,North,Services,15.0,£236.86,Yes,
+ORD-000105,Taylor Marlow,customer104@example.com,14/09/2024,South,Software,6.0,£322.16,Yes,
+ORD-000830,Taylor Brook,customer829@example.com,03/05/2025,North,Hardware,11.0,£201.20,Yes,
+ORD-000380,Morgan Marlow,customer379@example.com,29/03/2025,North,Hardware,,£202.91,Yes,
+ORD-000352,Morgan Ashford,customer351@example.com,10/04/2024,South,Software,2.0,£203.59,Yes,
+ORD-000294,Taylor Fenwick,customer293@example.com,13/10/2024,South,Hardware,13.0,£123.86,No,
+ORD-001237,Riley Marlow,customer1236@example.com,25/05/2024,East,Software,11.0,£604.27,Yes,
+ORD-000888,Alex Ashford,customer887@example.com,15/09/2024,North,Software,8.0,£247.49,No,
+ORD-001273,Taylor Hollis,customer1272@example.com,09/03/2025,West,Hardware,17.0,£100.37,No,
+ORD-001309,Alex Hollis,customer1308@example.com,06/10/2024,West,Software,12.0,£220.79,No,
+ORD-000092,Jamie Marlow,customer91@example.com,22/06/2024,North,Hardware,18.0,£63.32,Yes,
+ORD-000024,Alex Ashford,customer23@example.com,09/03/2025,West,Services,14.0,£302.76,Yes,
+ORD-001043,Jamie Ashford,customer1042@example.com,28/03/2024,West,Hardware,8.0,£115.44,Yes,
+ORD-001089,Riley Brook,customer1088@example.com,21/08/2024,North,Training,1.0,£191.34,Yes,
+ORD-000091,Casey Ashford,customer90@example.com,03/10/2024,North,Training,13.0,£379.10,No,
+ORD-001041,Casey Ashford,customer1040@example.com,06/03/2024,North,Software,1.0,£768.96,No,
+ORD-000524,Jordan Calder,customer523@example.com,19/04/2024,East,Hardware,3.0,£52.59,No,
+ORD-001308,Jamie Hollis,customer1307@example.com,29/03/2025,South,Hardware,12.0,£176.68,Yes,Customer asked for delivery updates by email
+ORD-000659,Morgan Brook,customer658@example.com,04/04/2025,East,Software,19.0,£323.64,No,
+ORD-000954,Taylor Ashford,customer953@example.com,07/03/2025,South,Training,5.0,£210.86,Yes,
+ORD-001114,Casey Fenwick,customer1113@example.com,18/06/2024,South,Training,2.0,£220.48,No,
+ORD-000957,Jordan Calder,customer956@example.com,17/03/2024,north ,Services,13.0,£250.53,No,
+ORD-001007,Jamie Brook,customer1006@example.com,04/09/2024,East,Hardware,13.0,£427.91,Yes,
+ORD-001443,Jordan Marlow,customer1442@example.com,17/01/2025,East,Hardware,10.0,£255.57,Yes,Customer asked for delivery updates by email
+ORD-001073,Casey Calder,customer1072@example.com,12/02/2025,South,Hardware,4.0,£129.82,Yes,
+ORD-000780,Casey Ashford,customer779@example.com,10/09/2024,South,Training,13.0,£98.38,No,
+ORD-000984,Morgan Ashford,customer983@example.com,10/06/2024,North,Hardware,3.0,£423.73,No,
+ORD-000602,Jamie Hollis,customer601@example.com,15/11/2024,South,Hardware,10.0,£277.99,No,
+ORD-000646,Taylor Hollis,customer645@example.com,30/01/2025,West,Services,4.0,£205.65,Yes,
+ORD-000224,Taylor Fenwick,customer223@example.com,28/06/2024,South,Services,2.0,£74.28,No,Customer asked for delivery updates by email
+ORD-001097,Taylor Ashford,customer1096@example.com,25/04/2024,SOUTH,Software,9.0,£542.12,Yes,Customer asked for delivery updates by email
+ORD-000214,Jordan Fenwick,customer213@example.com,02/02/2024,West,Hardware,7.0,£237.31,No,
+ORD-000826,Jordan Hollis,customer825@example.com,04/11/2024,East,Services,6.0,£406.06,No,Customer asked for delivery updates by email
+ORD-001326,Sam Marlow,customer1325@example.com,17/06/2025,SOUTH,Services,8.0,£781.88,Yes,Customer asked for delivery updates by email
+ORD-001141,Taylor Fenwick,customer1140@example.com,06/04/2024,South,Services,10.0,£428.78,Yes,
+ORD-000849,Sam Hollis,customer848@example.com,11/11/2024,North,Software,16.0,£513.87,No,
+ORD-000078,Morgan Marlow,customer77@example.com,15/10/2024,North,Services,5.0,£132.00,Yes,
+ORD-001093,Sam Hollis,customer1092@example.com,07/03/2024,North,Hardware,11.0,£138.46,No,
+ORD-000001,Jamie Fenwick,customer0@example.com,14/10/2024,South,Training,15.0,£488.73,Yes,Customer asked for delivery updates by email
+ORD-000389,Riley Hollis,customer388@example.com,12/05/2025,South,Training,16.0,£103.29,Yes,
+ORD-000598,Taylor Hollis,customer597@example.com,26/03/2025,SOUTH,Services,3.0,£168.70,Yes,Customer asked for delivery updates by email
+ORD-000440,Riley Ashford,customer439@example.com,08/06/2024,East,Training,4.0,£173.84,No,
+ORD-000998,Riley Brook,customer997@example.com,06/03/2024,East,Training,2.0,£51.80,Yes,
+ORD-000844,Jamie Brook,customer843@example.com,09/02/2025,North,Training,5.0,£154.10,Yes,Customer asked for delivery updates by email
+ORD-000587,Casey Marlow,customer586@example.com,21/04/2024,North,Hardware,1.0,£87.47,No,
+ORD-000822,Sam Ashford,customer821@example.com,21/11/2024,north ,Hardware,1.0,£160.64,Yes,
+ORD-001255,Jamie Marlow,customer1254@example.com,23/03/2024,South,Training,6.0,"£1,266.04",Yes,Customer asked for delivery updates by email
+ORD-000956,Jamie Brook,customer955@example.com,02/06/2024,North,Training,2.0,£337.39,No,
+ORD-000552,Sam Fenwick,customer551@example.com,01/05/2025,SOUTH,Training,18.0,£247.29,No,Customer asked for delivery updates by email
+ORD-001416,Jordan Fenwick,customer1415@example.com,17/09/2024,East,Services,,£143.06,No,Customer asked for delivery updates by email
+ORD-000298,Riley Marlow,customer297@example.com,13/05/2024,North,Services,8.0,£74.84,Yes,Customer asked for delivery updates by email
+ORD-000546,Alex Calder,customer545@example.com,16/05/2025,North,Training,7.0,£305.39,Yes,Customer asked for delivery updates by email
+ORD-000544,Riley Hollis,customer543@example.com,02/04/2025,West,Hardware,14.0,£109.26,No,
+ORD-000278,Casey Hollis,customer277@example.com,20/01/2024,North,Services,8.0,£626.46,Yes,
+ORD-001406,Riley Marlow,customer1405@example.com,10/05/2024,South,Software,11.0,£107.78,No,
+ORD-000323,Jordan Hollis,customer322@example.com,17/10/2024,West,Software,18.0,£134.56,Yes,
+ORD-000491,Riley Calder,customer490@example.com,18/04/2025,South,Training,13.0,£64.23,Yes,Customer asked for delivery updates by email
+ORD-001421,Riley Calder,customer1420@example.com,12/07/2024,South,Software,8.0,£132.60,Yes,
+ORD-000803,Jamie Hollis,customer802@example.com,01/07/2024,East,Training,17.0,£931.22,Yes,
+ORD-001169,Alex Fenwick,customer1168@example.com,18/01/2024,North,Training,13.0,£289.00,Yes,
+ORD-000981,Casey Calder,customer980@example.com,22/12/2024,North,Services,9.0,£283.80,Yes,
+ORD-000967,Casey Calder,customer966@example.com,13/07/2024,SOUTH,Software,,£179.76,Yes,
+ORD-001396,Jordan Brook,customer1395@example.com,28/05/2024,South,Training,18.0,£913.23,Yes,Customer asked for delivery updates by email
+ORD-001145,Casey Ashford,customer1144@example.com,12/06/2024,East,Training,12.0,£430.54,Yes,
+ORD-001016,Jamie Brook,customer1015@example.com,04/12/2024,SOUTH,Training,,£976.29,Yes,Customer asked for delivery updates by email
+ORD-000958,Taylor Marlow,customer957@example.com,11/10/2024,West,Software,13.0,£203.07,Yes,
+ORD-001199,Alex Ashford,customer1198@example.com,01/05/2025,SOUTH,Software,7.0,£127.60,No,
+ORD-000222,Taylor Brook,customer221@example.com,26/07/2024,North,Software,17.0,£417.47,Yes,
+ORD-001386,Jamie Brook,customer1385@example.com,17/07/2024,North,Hardware,7.0,£113.36,No,Customer asked for delivery updates by email
+ORD-001335,Jordan Fenwick,customer1334@example.com,06/01/2024,East,Training,1.0,£559.11,No,Customer asked for delivery updates by email
+ORD-000838,Sam Hollis,customer837@example.com,05/02/2024,West,Services,11.0,£142.23,No,
+ORD-001418,Sam Brook,customer1417@example.com,21/11/2024,South,Training,14.0,£144.59,No,
+ORD-001346,Alex Calder,customer1345@example.com,10/02/2025,South,Hardware,11.0,£466.75,No,
+ORD-000007,Jamie Ashford,customer6@example.com,05/03/2024,North,Software,1.0,£16.89,Yes,Customer asked for delivery updates by email
+ORD-000310,Jordan Marlow,customer309@example.com,07/11/2024,North,Software,11.0,£388.92,Yes,Customer asked for delivery updates by email
+ORD-001464,Casey Ashford,customer1463@example.com,13/05/2024,East,Services,2.0,£225.28,No,Customer asked for delivery updates by email
+ORD-001054,Jordan Calder,customer1053@example.com,10/02/2024,South,Hardware,11.0,"£1,157.17",No,
+ORD-000282,Jordan Calder,customer281@example.com,24/05/2024,East,Software,7.0,£172.03,Yes,Customer asked for delivery updates by email
+ORD-001277,Morgan Calder,customer1276@example.com,04/03/2025,South,Software,2.0,£207.65,No,Customer asked for delivery updates by email
+ORD-001324,Sam Fenwick,customer1323@example.com,08/03/2024,unknown,Software,8.0,£427.35,No,
+ORD-000149,Sam Fenwick,customer148@example.com,16/05/2024,East,Software,13.0,£79.33,No,Customer asked for delivery updates by email
+ORD-000398,Riley Ashford,customer397@example.com,23/03/2024,East,Software,8.0,£61.05,No,
+ORD-000852,Jordan Brook,customer851@example.com,19/01/2024,North,Hardware,5.0,£341.66,Yes,
+ORD-000328,Casey Marlow,customer327@example.com,24/08/2024,East,Training,11.0,£78.81,Yes,
+ORD-000487,Jamie Calder,customer486@example.com,26/05/2024,north ,Training,13.0,£452.06,Yes,
+ORD-000578,Jamie Fenwick,customer577@example.com,03/07/2024,East,Hardware,11.0,£266.33,Yes,
+ORD-000678,Riley Fenwick,customer677@example.com,06/06/2024,South,Services,5.0,£322.84,Yes,
+ORD-000523,Jamie Brook,customer522@example.com,17/04/2024,South,Training,10.0,£596.50,Yes,
+ORD-001202,Sam Hollis,customer1201@example.com,06/02/2025,North,Software,13.0,£709.71,Yes,
+ORD-001032,Jordan Marlow,customer1031@example.com,01/05/2025,South,Training,11.0,£147.99,No,
+ORD-000272,Riley Brook,customer271@example.com,10/03/2024,West,Services,18.0,£172.83,No,Customer asked for delivery updates by email
+ORD-000644,Sam Hollis,customer643@example.com,02/03/2024,South,Training,4.0,£223.99,Yes,
+ORD-001147,Taylor Marlow,customer1146@example.com,21/09/2024,North,Services,11.0,£119.68,No,
+ORD-000087,Morgan Fenwick,customer86@example.com,12/01/2025,South,Software,,£371.21,No,
+ORD-000165,Casey Fenwick,customer164@example.com,25/01/2024,West,Training,4.0,£415.55,No,Customer asked for delivery updates by email
+ORD-001316,Sam Fenwick,customer1315@example.com,21/12/2024,South,Services,19.0,£196.32,Yes,Customer asked for delivery updates by email
+ORD-000843,Jamie Fenwick,customer842@example.com,17/09/2024,South,Services,9.0,£785.35,Yes,
+ORD-000556,Jamie Brook,customer555@example.com,06/07/2024,East,Training,6.0,£567.27,Yes,Customer asked for delivery updates by email
+ORD-000194,Jordan Fenwick,customer193@example.com,05/12/2024,East,Hardware,6.0,£130.49,Yes,
+ORD-000327,Taylor Ashford,customer326@example.com,10/01/2025,North,Training,19.0,£88.93,Yes,Customer asked for delivery updates by email
+ORD-000344,Sam Calder,customer343@example.com,12/07/2024,East,Hardware,17.0,£211.99,Yes,
+ORD-000109,Riley Calder,customer108@example.com,02/12/2024,North,Software,2.0,£117.06,No,Customer asked for delivery updates by email
+ORD-000156,Jamie Marlow,customer155@example.com,07/09/2024,North,Software,5.0,£67.92,Yes,
+ORD-000531,Sam Brook,customer530@example.com,15/04/2024,West,Services,2.0,£145.33,Yes,
+ORD-001217,Morgan Marlow,customer1216@example.com,09/05/2024,North,Software,12.0,£313.33,Yes,
+ORD-000376,Casey Marlow,customer375@example.com,27/07/2024,South,Training,14.0,£58.50,No,
+ORD-000739,Taylor Calder,customer738@example.com,13/07/2024,South,Software,10.0,£256.97,Yes,
+ORD-001390,Taylor Calder,customer1389@example.com,01/05/2025,North,Training,16.0,£89.86,No,
+ORD-000771,Sam Marlow,customer770@example.com,01/04/2025,North,Hardware,,£454.39,No,
+ORD-000481,Jordan Brook,customer480@example.com,10/01/2025,North,Services,16.0,£191.66,Yes,Customer asked for delivery updates by email
+ORD-001393,Jordan Fenwick,customer1392@example.com,31/12/2024,West,Training,6.0,£74.45,Yes,
+ORD-001065,Riley Calder,customer1064@example.com,14/08/2024,West,Services,7.0,£151.95,Yes,
+ORD-000941,Alex Fenwick,customer940@example.com,10/03/2025,East,Training,7.0,£401.72,Yes,Customer asked for delivery updates by email
+ORD-001444,Taylor Calder,customer1443@example.com,30/07/2024,West,Hardware,11.0,£230.41,Yes,
+ORD-001289,Sam Marlow,customer1288@example.com,16/06/2024,North,Training,11.0,£114.33,No,
+ORD-000472,Casey Calder,customer471@example.com,12/08/2024,unknown,Hardware,8.0,£878.61,No,
+ORD-001285,Riley Marlow,customer1284@example.com,03/06/2025,North,Hardware,4.0,£357.84,Yes,Customer asked for delivery updates by email
+ORD-000017,Morgan Marlow,customer16@example.com,08/02/2024,South,Hardware,4.0,£441.82,Yes,Customer asked for delivery updates by email
+ORD-000766,Riley Hollis,customer765@example.com,28/02/2024,South,Software,18.0,£292.10,Yes,
+ORD-000696,Alex Fenwick,customer695@example.com,26/02/2025,South,Software,2.0,£170.02,Yes,
+ORD-000076,Riley Marlow,customer75@example.com,22/01/2025,East,Training,10.0,"£1,710.25",No,
+ORD-000135,Alex Marlow,customer134@example.com,13/02/2025,West,Hardware,14.0,£416.85,No,
+ORD-000002,Casey Marlow,customer1@example.com,14/12/2024,SOUTH,Software,7.0,"£1,142.62",No,Customer asked for delivery updates by email
+ORD-000438,Alex Fenwick,customer437@example.com,27/03/2024,East,Hardware,16.0,£483.39,No,
+ORD-001404,Morgan Hollis,customer1403@example.com,31/05/2024,South,Services,12.0,£155.92,Yes,
+ORD-000320,Alex Hollis,customer319@example.com,13/05/2024,South,Training,14.0,£36.97,No,
+ORD-000992,Alex Ashford,customer991@example.com,25/07/2024,East,Software,,£28.97,No,
+ORD-000915,Casey Brook,customer914@example.com,20/07/2024,South,Training,14.0,£155.63,No,Customer asked for delivery updates by email
+ORD-001319,Riley Hollis,customer1318@example.com,29/01/2025,East,Software,19.0,£108.43,No,
+ORD-001427,Taylor Brook,customer1426@example.com,12/09/2024,East,Training,6.0,£485.20,No,
+ORD-000322,Sam Ashford,customer321@example.com,23/05/2024,West,Hardware,7.0,£731.16,Yes,
+ORD-000568,Taylor Fenwick,customer567@example.com,15/06/2024,West,Hardware,3.0,£78.85,Yes,
+ORD-000898,Alex Fenwick,customer897@example.com,13/06/2024,West,Services,19.0,£203.84,Yes,
+ORD-000252,Casey Fenwick,customer251@example.com,25/03/2024,East,Services,4.0,£294.46,No,
+ORD-001213,Taylor Hollis,customer1212@example.com,24/02/2024,South,Hardware,19.0,£608.70,Yes,
+ORD-001099,Alex Marlow,customer1098@example.com,17/11/2024,north ,Training,8.0,£98.04,No,
+ORD-001362,Jamie Brook,customer1361@example.com,16/07/2024,South,Training,11.0,£848.44,No,
+ORD-000063,Morgan Hollis,customer62@example.com,28/04/2024,South,Software,7.0,£355.35,No,
+ORD-001352,Casey Calder,customer1351@example.com,22/02/2024,South,Hardware,13.0,£372.07,No,Customer asked for delivery updates by email
+ORD-000090,Sam Brook,customer89@example.com,12/08/2024,East,Software,11.0,£291.71,Yes,Customer asked for delivery updates by email
+ORD-001428,Sam Fenwick,customer1427@example.com,04/04/2025,South,Software,3.0,£228.32,No,
+ORD-000720,Sam Fenwick,customer719@example.com,05/06/2025,North,Hardware,8.0,£323.20,No,
+ORD-000157,Jordan Brook,customer156@example.com,30/10/2024,East,Hardware,2.0,£202.84,No,
+ORD-000442,Jordan Brook,customer441@example.com,23/05/2024,North,Training,13.0,£361.62,No,
+ORD-001275,Casey Hollis,customer1274@example.com,22/03/2024,SOUTH,Training,6.0,£266.92,No,
+ORD-000732,Taylor Calder,customer731@example.com,21/08/2024,South,Hardware,,£255.47,No,
+ORD-000415,Sam Calder,customer414@example.com,21/12/2024,South,Training,4.0,£474.04,No,
+ORD-001102,Casey Fenwick,customer1101@example.com,28/02/2025,SOUTH,Software,4.0,£795.12,Yes,
+ORD-000553,Taylor Ashford,customer552@example.com,30/01/2025,West,Training,18.0,"£1,243.03",Yes,
+ORD-000512,Riley Hollis,customer511@example.com,18/01/2024,North,Training,9.0,£67.57,No,
+ORD-001402,Casey Brook,customer1401@example.com,05/11/2024,South,Hardware,5.0,£804.57,No,
+ORD-000522,Jordan Fenwick,customer521@example.com,24/06/2024,East,Services,6.0,£202.91,No,
+ORD-000910,Sam Ashford,customer909@example.com,19/03/2024,South,Training,10.0,£529.48,No,Customer asked for delivery updates by email
+ORD-001268,Alex Brook,customer1267@example.com,11/04/2025,North,Training,6.0,£815.26,Yes,
+ORD-000709,Sam Ashford,customer708@example.com,01/02/2024,unknown,Training,4.0,£420.78,Yes,Customer asked for delivery updates by email
+ORD-000474,Jordan Fenwick,customer473@example.com,09/05/2024,West,Hardware,18.0,£627.34,Yes,Customer asked for delivery updates by email
+ORD-001026,Jamie Brook,customer1025@example.com,08/12/2024,North,Training,5.0,£97.99,No,Customer asked for delivery updates by email
+ORD-000762,Taylor Fenwick,customer761@example.com,05/05/2024,East,Hardware,9.0,£176.57,Yes,
+ORD-001474,Taylor Hollis,customer1473@example.com,05/01/2024,South,Services,14.0,£112.23,No,Customer asked for delivery updates by email
+ORD-000181,Jamie Marlow,customer180@example.com,30/08/2024,North,Training,12.0,£94.18,No,
+ORD-000728,Sam Marlow,customer727@example.com,08/03/2024,West,Services,13.0,£102.54,Yes,
+ORD-000756,Sam Brook,customer755@example.com,09/08/2024,North,Hardware,14.0,£217.44,No,
+ORD-001379,Casey Marlow,customer1378@example.com,19/04/2025,East,Hardware,1.0,£142.21,No,
+ORD-000402,Riley Marlow,customer401@example.com,16/04/2024,SOUTH,Hardware,2.0,£104.71,No,Customer asked for delivery updates by email
+ORD-000170,Sam Marlow,customer169@example.com,20/07/2024,north ,Training,,£289.82,Yes,
+ORD-000814,Casey Calder,customer813@example.com,11/10/2024,North,Hardware,15.0,£227.55,Yes,Customer asked for delivery updates by email
+ORD-000346,Jamie Marlow,customer345@example.com,29/01/2024,South,Training,12.0,£362.41,Yes,Customer asked for delivery updates by email
+ORD-000887,Jamie Ashford,customer886@example.com,17/04/2024,East,Hardware,15.0,£173.66,No,Customer asked for delivery updates by email
+ORD-000251,Jordan Calder,customer250@example.com,19/04/2025,East,Hardware,5.0,£141.33,No,
+ORD-000296,Taylor Marlow,customer295@example.com,05/01/2025,North,Training,2.0,£153.48,Yes,Customer asked for delivery updates by email
+ORD-001171,Riley Ashford,customer1170@example.com,26/06/2024,East,Hardware,17.0,£165.71,Yes,Customer asked for delivery updates by email
+ORD-000982,Morgan Fenwick,customer981@example.com,13/01/2024,North,Software,12.0,£163.85,Yes,
+ORD-000854,Riley Brook,customer853@example.com,06/06/2024,West,Hardware,19.0,£102.53,Yes,Customer asked for delivery updates by email
+ORD-001384,Riley Fenwick,customer1383@example.com,30/09/2024,West,Services,15.0,£314.65,No,Customer asked for delivery updates by email
+ORD-000263,Jamie Ashford,customer262@example.com,31/01/2025,West,Software,9.0,£313.97,No,
+ORD-000121,Jamie Ashford,customer120@example.com,16/03/2024,North,Software,11.0,£26.49,Yes,Customer asked for delivery updates by email
+ORD-001360,Alex Ashford,customer1359@example.com,05/05/2025,East,Hardware,4.0,£318.86,No,
+ORD-001247,Riley Fenwick,customer1246@example.com,09/10/2024,South,Services,8.0,£150.83,Yes,
+ORD-000220,Riley Hollis,customer219@example.com,04/06/2024,South,Services,,£238.83,Yes,
+ORD-000268,Casey Brook,customer267@example.com,07/02/2025,East,Training,14.0,£234.85,No,
+ORD-000369,Sam Marlow,customer368@example.com,12/01/2025,north ,Hardware,13.0,£251.80,Yes,
+ORD-000193,Sam Ashford,customer192@example.com,05/02/2024,West,Hardware,3.0,£164.00,No,
+ORD-000291,Morgan Ashford,customer290@example.com,11/06/2024,East,Services,17.0,£123.90,No,
+ORD-000693,Casey Calder,customer692@example.com,23/04/2024,North,Hardware,9.0,£183.85,Yes,
+ORD-000698,Morgan Fenwick,customer697@example.com,10/09/2024,East,Software,11.0,£136.99,No,
+ORD-000791,Alex Marlow,customer790@example.com,05/05/2024,South,Services,19.0,£84.35,Yes,
+ORD-001391,Jamie Hollis,customer1390@example.com,23/01/2024,North,Hardware,19.0,£236.54,Yes,
+ORD-001451,Riley Calder,customer1450@example.com,26/12/2024,South,Services,12.0,£109.34,No,Customer asked for delivery updates by email
+ORD-000878,Jamie Ashford,customer877@example.com,06/02/2025,East,Hardware,3.0,£41.09,Yes,Customer asked for delivery updates by email
+ORD-000547,Sam Brook,customer546@example.com,12/03/2024,East,Hardware,7.0,£53.91,No,
+ORD-000075,Morgan Ashford,customer74@example.com,06/04/2024,north ,Services,3.0,£235.78,No,
+ORD-001369,Jordan Calder,customer1368@example.com,04/10/2024,South,Software,5.0,£748.06,No,
+ORD-000785,Sam Hollis,customer784@example.com,23/06/2025,South,Services,8.0,£249.90,No,Customer asked for delivery updates by email
+ORD-000253,Jordan Brook,customer252@example.com,20/12/2024,East,Training,15.0,£101.01,No,Customer asked for delivery updates by email
+ORD-000433,Jamie Fenwick,customer432@example.com,08/03/2024,East,Software,9.0,£85.26,No,Customer asked for delivery updates by email
+ORD-001154,Alex Marlow,customer1153@example.com,18/12/2024,South,Training,9.0,£103.10,No,
+ORD-000597,Jordan Ashford,customer596@example.com,05/01/2024,north ,Services,11.0,£184.90,No,
+ORD-001425,Jordan Hollis,customer1424@example.com,07/01/2024,South,Hardware,4.0,£217.96,No,
+ORD-000012,Jordan Brook,customer11@example.com,01/06/2024,North,Software,5.0,£419.97,No,
+ORD-000769,Taylor Hollis,customer768@example.com,25/11/2024,East,Software,18.0,£148.69,Yes,
+ORD-000655,Riley Calder,customer654@example.com,22/02/2024,South,Software,,£521.70,Yes,
+ORD-000989,Riley Ashford,customer988@example.com,18/06/2024,East,Hardware,17.0,£303.34,No,Customer asked for delivery updates by email
+ORD-001000,Taylor Brook,customer999@example.com,05/02/2024,South,Hardware,9.0,£287.17,No,
+ORD-000210,Alex Ashford,customer209@example.com,23/07/2024,South,Hardware,2.0,£168.98,Yes,
+ORD-000788,Jamie Ashford,customer787@example.com,29/04/2025,South,Hardware,7.0,£419.08,No,
+ORD-000802,Morgan Ashford,customer801@example.com,12/05/2024,East,Software,14.0,£331.29,No,Customer asked for delivery updates by email
+ORD-001367,Casey Ashford,customer1366@example.com,05/05/2024,West,Hardware,2.0,£156.66,Yes,Customer asked for delivery updates by email
+ORD-000180,Riley Ashford,customer179@example.com,19/06/2024,East,Training,15.0,£220.38,No,
+ORD-001049,Morgan Hollis,customer1048@example.com,02/05/2025,East,Software,11.0,£193.62,Yes,Customer asked for delivery updates by email
+ORD-000514,Sam Hollis,customer513@example.com,31/08/2024,East,Software,5.0,£216.97,Yes,
+ORD-000313,Jamie Fenwick,customer312@example.com,16/07/2024,West,Training,3.0,£207.71,Yes,
+ORD-000441,Riley Fenwick,customer440@example.com,04/05/2025,North,Services,10.0,£536.49,Yes,
+ORD-000622,Sam Brook,customer621@example.com,13/07/2024,East,Hardware,1.0,£368.54,No,
+ORD-000161,Taylor Brook,customer160@example.com,11/05/2024,South,Hardware,15.0,£771.16,No,Customer asked for delivery updates by email
+ORD-000912,Riley Hollis,customer911@example.com,20/05/2024,North,Hardware,16.0,£384.98,No,
+ORD-000377,Riley Brook,customer376@example.com,11/01/2025,West,Training,17.0,£162.12,Yes,
+ORD-000206,Taylor Ashford,customer205@example.com,27/03/2024,South,Services,9.0,£689.31,No,
+ORD-000289,Sam Hollis,customer288@example.com,14/06/2025,West,Hardware,17.0,£81.76,No,
+ORD-000057,Taylor Hollis,customer56@example.com,19/10/2024,North,Software,9.0,£73.51,Yes,
+ORD-000685,Riley Ashford,customer684@example.com,28/02/2025,North,Training,,£369.39,No,Customer asked for delivery updates by email
+ORD-000385,Morgan Brook,customer384@example.com,19/03/2025,East,Hardware,8.0,£529.36,No,
+ORD-000501,Jamie Calder,customer500@example.com,03/01/2025,north ,Services,1.0,£103.81,Yes,
+ORD-001138,Taylor Calder,customer1137@example.com,23/11/2024,East,Training,2.0,£423.17,No,
+ORD-000950,Jamie Hollis,customer949@example.com,29/04/2025,South,Software,10.0,£349.52,No,
+ORD-000232,Alex Hollis,customer231@example.com,16/04/2024,South,Software,,£626.55,No,
+ORD-001276,Taylor Calder,customer1275@example.com,22/03/2024,West,Software,14.0,£597.55,Yes,Customer asked for delivery updates by email
+ORD-000426,Casey Marlow,customer425@example.com,25/02/2025,North,Software,14.0,£516.66,No,
+ORD-001219,Jamie Calder,customer1218@example.com,28/01/2024,East,Hardware,3.0,£301.86,Yes,Customer asked for delivery updates by email
+ORD-000742,Morgan Marlow,customer741@example.com,20/03/2025,West,Software,18.0,£217.94,Yes,Customer asked for delivery updates by email
+ORD-000311,Taylor Fenwick,customer310@example.com,20/02/2025,East,Hardware,2.0,£443.04,No,
+ORD-000590,Riley Fenwick,customer589@example.com,08/06/2024,South,Training,13.0,£53.85,No,
+ORD-000238,Casey Brook,customer237@example.com,04/09/2024,West,Services,,£185.37,Yes,Customer asked for delivery updates by email
+ORD-000237,Taylor Fenwick,customer236@example.com,19/09/2024,north ,Training,18.0,£339.77,No,Customer asked for delivery updates by email
+ORD-000427,Riley Calder,customer426@example.com,22/01/2025,West,Hardware,19.0,£317.58,Yes,
+ORD-000968,Jamie Fenwick,customer967@example.com,17/06/2024,West,Training,13.0,£119.38,No,
+ORD-001357,Jordan Ashford,customer1356@example.com,21/07/2024,North,Hardware,,£482.59,Yes,
+ORD-000582,Alex Marlow,customer581@example.com,27/04/2024,North,Services,9.0,£122.90,Yes,
+ORD-001136,Jamie Ashford,customer1135@example.com,31/01/2025,West,Software,12.0,£77.59,Yes,
+ORD-000176,Casey Calder,customer175@example.com,29/05/2024,North,Software,3.0,£72.48,Yes,Customer asked for delivery updates by email
+ORD-001142,Jamie Hollis,customer1141@example.com,12/01/2025,West,Training,1.0,£395.85,Yes,
+ORD-001204,Riley Marlow,customer1203@example.com,08/01/2025,West,Hardware,14.0,£218.16,No,Customer asked for delivery updates by email
+ORD-001115,Casey Hollis,customer1114@example.com,05/01/2025,East,Services,8.0,£168.89,No,
+ORD-001472,Alex Hollis,customer1471@example.com,29/05/2025,South,Hardware,8.0,£363.87,Yes,
+ORD-000457,Alex Fenwick,customer456@example.com,08/02/2025,North,Services,2.0,£182.06,No,Customer asked for delivery updates by email
+ORD-000817,Alex Calder,customer816@example.com,11/11/2024,North,Software,19.0,£170.04,No,
+ORD-001492,Jamie Calder,customer1491@example.com,22/09/2024,West,Hardware,15.0,£425.00,Yes,Customer asked for delivery updates by email
+ORD-000824,Alex Fenwick,customer823@example.com,28/07/2024,South,Software,3.0,£353.76,Yes,Customer asked for delivery updates by email
+ORD-001467,Casey Brook,customer1466@example.com,09/04/2024,South,Software,2.0,£244.32,Yes,
+ORD-000318,Jordan Calder,customer317@example.com,06/10/2024,East,Software,2.0,£375.02,No,
+ORD-001465,Jamie Marlow,customer1464@example.com,09/08/2024,North,Software,12.0,£271.98,Yes,
+ORD-000983,Sam Marlow,customer982@example.com,29/11/2024,South,Hardware,3.0,£160.30,Yes,
+ORD-000672,Morgan Ashford,customer671@example.com,10/01/2024,West,Software,18.0,£150.55,Yes,
+ORD-001290,Jamie Calder,customer1289@example.com,07/11/2024,South,Training,6.0,"£1,435.71",Yes,
+ORD-000153,Casey Hollis,customer152@example.com,05/12/2024,East,Hardware,15.0,£79.28,No,Customer asked for delivery updates by email
+ORD-000559,Alex Brook,customer558@example.com,18/04/2024,East,Training,2.0,£78.24,Yes,
+ORD-000987,Taylor Calder,customer986@example.com,17/04/2025,SOUTH,Services,3.0,£150.70,Yes,Customer asked for delivery updates by email
+ORD-001383,Casey Calder,customer1382@example.com,11/03/2024,West,Software,19.0,£144.29,Yes,
+ORD-000924,Jordan Ashford,customer923@example.com,28/08/2024,West,Services,9.0,£176.19,No,
+ORD-001249,Casey Ashford,customer1248@example.com,15/04/2025,West,Services,19.0,£112.75,Yes,Customer asked for delivery updates by email
+ORD-001287,Alex Calder,customer1286@example.com,31/01/2024,North,Services,14.0,£222.95,No,
+ORD-001381,Jamie Fenwick,customer1380@example.com,25/11/2024,East,Software,16.0,£242.92,No,
+ORD-000753,Sam Fenwick,customer752@example.com,19/06/2024,West,Hardware,4.0,£86.70,No,
+ORD-000787,Sam Marlow,customer786@example.com,10/09/2024,South,Services,13.0,"£1,180.94",No,
+ORD-001364,Jordan Marlow,customer1363@example.com,21/05/2025,North,Training,18.0,£607.44,No,
+ORD-000575,Morgan Hollis,customer574@example.com,17/12/2024,West,Software,1.0,£125.65,Yes,
+ORD-001321,Alex Hollis,customer1320@example.com,16/09/2024,West,Services,3.0,£706.61,Yes,Customer asked for delivery updates by email
+ORD-000265,Riley Ashford,customer264@example.com,15/07/2024,north ,Hardware,,£885.82,Yes,
+ORD-000292,Jamie Brook,customer291@example.com,19/12/2024,East,Hardware,18.0,£171.62,Yes,
+ORD-001306,Morgan Brook,customer1305@example.com,02/07/2024,South,Hardware,10.0,£91.41,No,
+ORD-000600,Morgan Calder,customer599@example.com,18/03/2024,West,Services,18.0,£97.25,Yes,
+ORD-000978,Morgan Hollis,customer977@example.com,18/05/2024,North,Training,6.0,£482.61,No,Customer asked for delivery updates by email
+ORD-000155,Sam Fenwick,customer154@example.com,23/01/2025,South,Services,7.0,£786.90,Yes,
+ORD-001044,Morgan Calder,customer1043@example.com,03/12/2024,South,Hardware,7.0,£187.14,No,Customer asked for delivery updates by email
+ORD-000023,Riley Fenwick,customer22@example.com,21/04/2024,East,Training,12.0,£197.07,Yes,
+ORD-000863,Jordan Hollis,customer862@example.com,21/01/2024,North,Hardware,6.0,£201.27,No,
+ORD-001430,Alex Calder,customer1429@example.com,01/04/2024,West,Hardware,3.0,"£1,317.09",No,
+ORD-001265,Riley Marlow,customer1264@example.com,22/05/2025,SOUTH,Software,,£133.36,Yes,Customer asked for delivery updates by email
+ORD-000886,Riley Brook,customer885@example.com,29/04/2025,West,Services,18.0,£363.36,No,Customer asked for delivery updates by email
+ORD-001060,Sam Hollis,customer1059@example.com,21/05/2024,South,Software,14.0,£69.34,Yes,
+ORD-001420,Taylor Calder,customer1419@example.com,27/01/2024,East,Software,2.0,£43.66,No,
+ORD-000810,Jordan Marlow,customer809@example.com,09/05/2025,East,Software,5.0,£471.31,No,
+ORD-000259,Riley Fenwick,customer258@example.com,13/11/2024,North,Training,10.0,£117.75,No,
+ORD-000228,Alex Fenwick,customer227@example.com,30/11/2024,South,Hardware,6.0,£344.18,No,Customer asked for delivery updates by email
+ORD-000317,Jordan Marlow,customer316@example.com,26/05/2024,West,Training,11.0,£119.42,Yes,
+ORD-000947,Jordan Calder,customer946@example.com,01/10/2024,South,Hardware,17.0,"£1,320.16",Yes,
+ORD-000108,Jordan Hollis,customer107@example.com,24/05/2024,West,Software,15.0,£134.00,Yes,
+ORD-001395,Sam Calder,customer1394@example.com,10/06/2025,East,Hardware,8.0,£39.36,Yes,Customer asked for delivery updates by email
+ORD-001167,Jamie Brook,customer1166@example.com,21/04/2024,West,Software,12.0,£812.24,No,Customer asked for delivery updates by email
+ORD-000428,Taylor Calder,customer427@example.com,07/09/2024,unknown,Training,12.0,"£1,804.50",No,
+ORD-000086,Jamie Fenwick,customer85@example.com,13/04/2024,East,Hardware,16.0,£163.52,No,Customer asked for delivery updates by email
+ORD-001186,Morgan Hollis,customer1185@example.com,02/12/2024,East,Training,13.0,£602.09,Yes,
+ORD-001119,Sam Marlow,customer1118@example.com,12/01/2024,north ,Services,18.0,£463.59,No,
+ORD-001078,Riley Hollis,customer1077@example.com,05/08/2024,North,Training,18.0,£773.50,No,
+ORD-000593,Sam Marlow,customer592@example.com,03/12/2024,East,Training,2.0,£251.33,Yes,Customer asked for delivery updates by email
+ORD-000611,Taylor Marlow,customer610@example.com,04/02/2024,North,Software,1.0,£411.06,Yes,Customer asked for delivery updates by email
+ORD-001039,Taylor Marlow,customer1038@example.com,18/08/2024,South,Hardware,17.0,£254.96,Yes,Customer asked for delivery updates by email
+ORD-000525,Sam Fenwick,customer524@example.com,20/10/2024,South,Hardware,1.0,£691.84,No,
+ORD-000031,Jordan Calder,customer30@example.com,11/04/2025,South,Software,8.0,£306.17,No,
+ORD-000011,Riley Brook,customer10@example.com,25/02/2025,West,Training,6.0,£728.98,No,
+ORD-000961,Taylor Calder,customer960@example.com,27/04/2025,West,Services,14.0,£94.53,Yes,Customer asked for delivery updates by email
+ORD-000439,Alex Fenwick,customer438@example.com,10/03/2024,North,Software,12.0,£174.15,Yes,Customer asked for delivery updates by email
+ORD-000343,Taylor Hollis,customer342@example.com,27/12/2024,South,Services,12.0,£114.96,Yes,
+ORD-000711,Jamie Hollis,customer710@example.com,12/01/2024,North,Training,16.0,£647.41,Yes,
+ORD-001337,Alex Fenwick,customer1336@example.com,19/05/2025,North,Hardware,,£546.03,No,Customer asked for delivery updates by email
+ORD-000459,Sam Hollis,customer458@example.com,05/04/2025,North,Software,3.0,£127.10,No,
+ORD-001258,Taylor Fenwick,customer1257@example.com,22/01/2025,North,Training,15.0,£645.57,No,Customer asked for delivery updates by email
+ORD-000670,Alex Fenwick,customer669@example.com,24/02/2025,East,Hardware,3.0,£92.00,Yes,Customer asked for delivery updates by email
+ORD-001133,Casey Fenwick,customer1132@example.com,22/02/2025,unknown,Services,7.0,£171.22,No,
+ORD-000126,Sam Brook,customer125@example.com,20/12/2024,North,Training,12.0,£90.28,Yes,
+ORD-000258,Jordan Hollis,customer257@example.com,19/05/2024,North,Hardware,10.0,£105.92,Yes,
+ORD-001200,Alex Brook,customer1199@example.com,25/01/2024,South,Software,7.0,£192.07,Yes,
+ORD-000848,Riley Ashford,customer847@example.com,09/09/2024,North,Services,15.0,£168.45,Yes,Customer asked for delivery updates by email
+ORD-000314,Alex Hollis,customer313@example.com,22/08/2024,North,Training,5.0,£286.39,No,Customer asked for delivery updates by email
+ORD-000892,Casey Marlow,customer891@example.com,09/03/2024,North,Hardware,16.0,£953.54,Yes,
+ORD-001066,Riley Calder,customer1065@example.com,08/01/2024,East,Training,3.0,£233.22,No,
+ORD-000005,Alex Brook,customer4@example.com,05/04/2025,South,Software,1.0,£803.35,No,Customer asked for delivery updates by email
+ORD-001069,Riley Fenwick,customer1068@example.com,04/08/2024,South,Hardware,6.0,£222.81,Yes,
+ORD-000199,Morgan Marlow,customer198@example.com,24/02/2024,West,Services,5.0,£236.90,No,
+ORD-000629,Jamie Fenwick,customer628@example.com,17/06/2024,South,Hardware,4.0,£77.53,No,Customer asked for delivery updates by email
+ORD-000410,Morgan Hollis,customer409@example.com,18/04/2024,north ,Software,12.0,£869.15,Yes,
+ORD-001282,Jamie Ashford,customer1281@example.com,05/07/2024,East,Hardware,17.0,£369.65,No,
+ORD-000717,Riley Calder,customer716@example.com,07/08/2024,West,Hardware,3.0,£164.88,No,
+ORD-000850,Sam Ashford,customer849@example.com,21/03/2025,north ,Software,,£180.69,No,Customer asked for delivery updates by email
+ORD-000175,Casey Ashford,customer174@example.com,05/08/2024,East,Training,2.0,£186.59,Yes,
+ORD-001283,Taylor Calder,customer1282@example.com,11/03/2025,East,Training,5.0,£176.79,Yes,
+ORD-001087,Jordan Ashford,customer1086@example.com,26/04/2025,East,Services,10.0,£181.09,Yes,
+ORD-000840,Taylor Fenwick,customer839@example.com,19/02/2025,West,Services,13.0,£189.26,Yes,
+ORD-000470,Riley Hollis,customer469@example.com,31/08/2024,West,Software,2.0,£530.68,No,
+ORD-000203,Sam Fenwick,customer202@example.com,29/11/2024,East,Software,16.0,£388.20,No,
+ORD-000972,Morgan Marlow,customer971@example.com,11/01/2024,North,Services,14.0,£337.91,Yes,Customer asked for delivery updates by email
+ORD-000596,Taylor Fenwick,customer595@example.com,16/05/2025,East,Services,5.0,£177.32,Yes,
+ORD-000632,Sam Marlow,customer631@example.com,05/06/2025,South,Services,,£37.29,Yes,
+ORD-000178,Casey Hollis,customer177@example.com,12/02/2024,South,Services,13.0,£62.49,No,
+ORD-000276,Jordan Hollis,customer275@example.com,28/03/2025,East,Software,10.0,£193.91,Yes,
+ORD-000908,Alex Marlow,customer907@example.com,04/02/2025,West,Services,8.0,£379.04,No,
+ORD-000413,Riley Marlow,customer412@example.com,06/02/2024,North,Training,,£236.20,No,Customer asked for delivery updates by email
+ORD-000014,Jamie Calder,customer13@example.com,12/02/2025,North,Training,19.0,£41.64,No,Customer asked for delivery updates by email
+ORD-000484,Morgan Marlow,customer483@example.com,14/11/2024,north ,Training,18.0,£325.34,Yes,
+ORD-001469,Casey Fenwick,customer1468@example.com,02/11/2024,South,Training,,£132.23,Yes,
+ORD-001458,Morgan Fenwick,customer1457@example.com,10/01/2025,North,Services,18.0,£220.56,No,Customer asked for delivery updates by email
+ORD-000476,Riley Fenwick,customer475@example.com,28/05/2025,West,Software,10.0,£324.93,Yes,Customer asked for delivery updates by email
+ORD-001052,Sam Fenwick,customer1051@example.com,11/07/2024,East,Training,2.0,£404.90,No,
+ORD-000539,Riley Hollis,customer538@example.com,03/08/2024,South,Training,10.0,£199.97,No,Customer asked for delivery updates by email
+ORD-000616,Alex Hollis,customer615@example.com,04/04/2024,East,Software,16.0,£134.73,No,
+ORD-000985,Jordan Hollis,customer984@example.com,29/01/2025,North,Software,1.0,£940.98,Yes,
+ORD-000118,Casey Ashford,customer117@example.com,22/06/2024,South,Software,19.0,£194.20,Yes,
+ORD-000537,Sam Ashford,customer536@example.com,25/06/2024,South,Training,12.0,£190.51,No,
+ORD-001128,Taylor Ashford,customer1127@example.com,06/04/2024,north ,Services,8.0,£144.21,No,Customer asked for delivery updates by email
+ORD-001299,Alex Fenwick,customer1298@example.com,23/04/2025,South,Software,9.0,£607.08,No,Customer asked for delivery updates by email
+ORD-000642,Casey Hollis,customer641@example.com,12/03/2025,West,Training,18.0,£99.62,No,Customer asked for delivery updates by email
+ORD-000603,Alex Calder,customer602@example.com,23/08/2024,West,Training,9.0,£210.36,Yes,
+ORD-001211,Jordan Hollis,customer1210@example.com,29/04/2024,North,Training,16.0,£175.71,No,Customer asked for delivery updates by email
+ORD-001190,Riley Marlow,customer1189@example.com,27/02/2024,West,Services,11.0,£119.82,No,
+ORD-001035,Riley Ashford,customer1034@example.com,16/01/2024,South,Services,17.0,£224.86,Yes,Customer asked for delivery updates by email
+ORD-000164,Morgan Ashford,customer163@example.com,29/01/2025,West,Hardware,16.0,£584.60,No,Customer asked for delivery updates by email
+ORD-000112,Riley Marlow,customer111@example.com,29/04/2024,North,Hardware,10.0,£112.25,No,
+ORD-000345,Casey Ashford,customer344@example.com,25/08/2024,South,Software,14.0,£499.52,Yes,
+ORD-001191,Jamie Ashford,customer1190@example.com,30/11/2024,South,Software,19.0,£771.25,Yes,
+ORD-001480,Morgan Hollis,customer1479@example.com,06/08/2024,north ,Training,5.0,£117.61,No,Customer asked for delivery updates by email
+ORD-000483,Sam Calder,customer482@example.com,27/05/2025,West,Services,13.0,£433.73,No,
+ORD-001333,Taylor Brook,customer1332@example.com,12/06/2025,north ,Training,8.0,£771.55,Yes,
+ORD-001278,Riley Calder,customer1277@example.com,04/12/2024,East,Hardware,2.0,£554.17,No,
+ORD-000131,Jordan Marlow,customer130@example.com,03/12/2024,East,Services,16.0,£375.56,Yes,Customer asked for delivery updates by email
+ORD-001294,Riley Marlow,customer1293@example.com,10/02/2025,North,Training,8.0,£645.14,Yes,Customer asked for delivery updates by email
+ORD-001301,Casey Brook,customer1300@example.com,18/06/2024,North,Hardware,19.0,£228.86,No,
+ORD-000339,Jordan Calder,customer338@example.com,03/12/2024,East,Training,5.0,£332.50,Yes,
+ORD-000906,Morgan Fenwick,customer905@example.com,11/02/2025,North,Software,1.0,£70.30,No,Customer asked for delivery updates by email
+ORD-001359,Taylor Calder,customer1358@example.com,19/11/2024,SOUTH,Training,8.0,£664.11,Yes,Customer asked for delivery updates by email
+ORD-000073,Taylor Marlow,customer72@example.com,25/10/2024,North,Software,14.0,£532.77,Yes,Customer asked for delivery updates by email
+ORD-000515,Morgan Hollis,customer514@example.com,06/06/2024,South,Services,9.0,£525.08,No,Customer asked for delivery updates by email
+ORD-000970,Riley Fenwick,customer969@example.com,24/03/2025,West,Hardware,6.0,£164.94,Yes,Customer asked for delivery updates by email
+ORD-000516,Taylor Calder,customer515@example.com,04/02/2024,South,Software,14.0,£306.04,No,
+ORD-001223,Casey Calder,customer1222@example.com,25/07/2024,East,Training,14.0,£966.65,No,
+ORD-000379,Taylor Calder,customer378@example.com,28/10/2024,North,Services,5.0,£494.61,Yes,
+ORD-000013,Casey Brook,customer12@example.com,24/04/2025,South,Software,1.0,£270.04,No,
+ORD-000448,Jamie Hollis,customer447@example.com,02/03/2024,North,Hardware,17.0,£590.60,Yes,
+ORD-000986,Casey Fenwick,customer985@example.com,06/11/2024,East,Software,19.0,£325.81,Yes,
+ORD-000209,Jamie Marlow,customer208@example.com,17/12/2024,West,Training,12.0,£151.67,Yes,
+ORD-000304,Morgan Hollis,customer303@example.com,24/01/2025,West,Training,19.0,£942.76,No,Customer asked for delivery updates by email
+ORD-000577,Alex Fenwick,customer576@example.com,28/04/2024,South,Software,19.0,£139.59,No,
+ORD-000621,Riley Brook,customer620@example.com,24/03/2025,North,Training,18.0,£238.08,Yes,
+ORD-000944,Jordan Marlow,customer943@example.com,10/06/2025,East,Hardware,10.0,£216.82,No,
+ORD-001067,Jamie Hollis,customer1066@example.com,19/04/2025,North,Training,9.0,£308.28,Yes,
+ORD-000566,Riley Hollis,customer565@example.com,02/11/2024,East,Hardware,16.0,£853.59,Yes,Customer asked for delivery updates by email
+ORD-001382,Sam Brook,customer1381@example.com,16/10/2024,West,Hardware,13.0,£250.92,No,
+ORD-000694,Alex Ashford,customer693@example.com,10/03/2025,North,Hardware,15.0,£304.86,Yes,
+ORD-001292,Morgan Calder,customer1291@example.com,20/05/2024,East,Training,19.0,£424.52,Yes,
+ORD-001374,Jamie Brook,customer1373@example.com,09/04/2025,North,Services,1.0,£344.00,Yes,
+ORD-000645,Sam Calder,customer644@example.com,03/02/2024,East,Hardware,13.0,£238.01,Yes,
+ORD-000883,Jamie Ashford,customer882@example.com,28/10/2024,East,Services,12.0,£642.69,Yes,
+ORD-000341,Alex Brook,customer340@example.com,07/06/2024,South,Services,10.0,£620.14,No,
+ORD-000918,Jordan Marlow,customer917@example.com,14/04/2025,South,Services,13.0,£126.39,Yes,Customer asked for delivery updates by email
+ORD-000347,Jordan Marlow,customer346@example.com,23/04/2025,South,Hardware,16.0,£164.15,Yes,
+ORD-001439,Taylor Fenwick,customer1438@example.com,05/01/2024,East,Services,10.0,£574.90,Yes,
+ORD-001325,Casey Fenwick,customer1324@example.com,29/01/2024,East,Hardware,15.0,£83.31,No,
+ORD-000305,Jordan Hollis,customer304@example.com,02/09/2024,SOUTH,Services,17.0,£211.36,Yes,
+ORD-000037,Casey Calder,customer36@example.com,29/05/2024,West,Services,15.0,£791.11,No,Customer asked for delivery updates by email
+ORD-000812,Casey Calder,customer811@example.com,18/02/2024,unknown,Services,18.0,£146.94,No,Customer asked for delivery updates by email
+ORD-000043,Sam Fenwick,customer42@example.com,05/01/2024,North,Software,10.0,£150.97,No,
+ORD-001238,Alex Fenwick,customer1237@example.com,31/01/2025,East,Training,11.0,£538.90,No,
+ORD-000395,Jordan Brook,customer394@example.com,20/01/2024,South,Software,11.0,£93.38,Yes,
+ORD-000879,Morgan Brook,customer878@example.com,08/01/2025,north ,Hardware,3.0,£303.11,No,
+ORD-001314,Jordan Fenwick,customer1313@example.com,28/04/2025,North,Services,16.0,£661.66,Yes,Customer asked for delivery updates by email
+ORD-001224,Riley Marlow,customer1223@example.com,06/03/2024,East,Software,4.0,£604.47,Yes,Customer asked for delivery updates by email
+ORD-000734,Jamie Ashford,customer733@example.com,20/01/2025,north ,Training,6.0,"£1,139.19",Yes,
+ORD-000460,Jamie Calder,customer459@example.com,28/09/2024,East,Software,16.0,£392.19,No,Customer asked for delivery updates by email
+ORD-000708,Riley Calder,customer707@example.com,27/06/2024,North,Software,,£403.52,Yes,Customer asked for delivery updates by email
+ORD-000424,Casey Hollis,customer423@example.com,15/09/2024,SOUTH,Training,13.0,£155.89,Yes,Customer asked for delivery updates by email
+ORD-001498,Jamie Brook,customer1497@example.com,05/11/2024,South,Hardware,6.0,£995.69,No,
+ORD-000946,Casey Ashford,customer945@example.com,23/04/2025,South,Hardware,10.0,£116.81,Yes,Customer asked for delivery updates by email
+ORD-000880,Taylor Marlow,customer879@example.com,08/12/2024,North,Software,1.0,£346.23,Yes,
+ORD-000295,Sam Hollis,customer294@example.com,06/06/2025,North,Hardware,15.0,£835.78,Yes,
+ORD-000586,Riley Hollis,customer585@example.com,08/06/2025,South,Hardware,19.0,£176.02,No,
+ORD-000027,Jamie Calder,customer26@example.com,12/07/2024,North,Hardware,8.0,£246.94,No,
+ORD-000681,Alex Ashford,customer680@example.com,20/11/2024,North,Software,16.0,£270.27,No,
+ORD-001056,Taylor Calder,customer1055@example.com,12/03/2024,SOUTH,Software,7.0,£112.15,No,
+ORD-001424,Taylor Hollis,customer1423@example.com,04/05/2025,South,Hardware,16.0,£158.25,Yes,
+ORD-000136,Sam Calder,customer135@example.com,30/03/2025,unknown,Hardware,14.0,£138.11,Yes,Customer asked for delivery updates by email
+ORD-000511,Morgan Hollis,customer510@example.com,14/04/2024,North,Hardware,9.0,£463.27,Yes,Customer asked for delivery updates by email
+ORD-000211,Morgan Calder,customer210@example.com,18/08/2024,East,Hardware,15.0,£357.29,No,
+ORD-001116,Alex Marlow,customer1115@example.com,10/04/2025,North,Services,15.0,£133.81,No,
+ORD-000354,Jamie Fenwick,customer353@example.com,13/08/2024,north ,Software,13.0,£81.92,Yes,
+ORD-000965,Casey Ashford,customer964@example.com,17/08/2024,East,Hardware,1.0,£454.11,Yes,
+ORD-001260,Sam Marlow,customer1259@example.com,08/02/2025,North,Hardware,3.0,£33.88,No,
+ORD-000853,Casey Brook,customer852@example.com,19/12/2024,North,Training,19.0,£83.72,Yes,
+ORD-000056,Sam Ashford,customer55@example.com,05/03/2025,East,Training,10.0,£222.78,No,
+ORD-000464,Alex Calder,customer463@example.com,08/06/2025,East,Training,4.0,£45.47,Yes,
+ORD-001434,Casey Marlow,customer1433@example.com,31/08/2024,North,Software,4.0,£370.04,No,
+ORD-001455,Morgan Calder,customer1454@example.com,01/05/2025,East,Training,11.0,£179.51,Yes,Customer asked for delivery updates by email
+ORD-000857,Taylor Fenwick,customer856@example.com,18/04/2025,West,Training,11.0,£445.68,Yes,
+ORD-000217,Casey Marlow,customer216@example.com,13/06/2025,East,Services,4.0,£609.13,No,
+ORD-001372,Jordan Hollis,customer1371@example.com,24/03/2024,East,Hardware,9.0,£367.77,Yes,
+ORD-000041,Morgan Brook,customer40@example.com,22/04/2025,West,Services,10.0,£100.51,No,
+ORD-000885,Taylor Ashford,customer884@example.com,16/05/2024,East,Hardware,3.0,£110.86,Yes,Customer asked for delivery updates by email
+ORD-000397,Alex Hollis,customer396@example.com,14/04/2024,South,Services,16.0,£187.60,No,
+ORD-001466,Jamie Calder,customer1465@example.com,09/06/2024,North,Software,12.0,£176.19,No,
+ORD-001064,Morgan Hollis,customer1063@example.com,07/03/2024,North,Services,14.0,£801.94,Yes,
+ORD-001252,Riley Ashford,customer1251@example.com,17/02/2024,north ,Hardware,4.0,£573.20,Yes,
+ORD-001397,Sam Calder,customer1396@example.com,19/05/2024,unknown,Training,10.0,£72.50,No,
+ORD-000999,Sam Marlow,customer998@example.com,09/02/2025,West,Hardware,10.0,"£1,302.87",No,
+ORD-001409,Jamie Hollis,customer1408@example.com,22/03/2024,East,Hardware,5.0,£180.21,No,
+ORD-000179,Jamie Hollis,customer178@example.com,31/07/2024,South,Training,15.0,£254.18,No,
+ORD-000177,Alex Hollis,customer176@example.com,01/05/2024,South,Software,19.0,£228.92,No,Customer asked for delivery updates by email
+ORD-000741,Jamie Calder,customer740@example.com,17/05/2025,East,Hardware,17.0,£605.41,Yes,Customer asked for delivery updates by email
+ORD-000508,Casey Fenwick,customer507@example.com,22/03/2025,North,Services,18.0,£367.13,Yes,
+ORD-000571,Taylor Hollis,customer570@example.com,26/02/2024,South,Training,15.0,£170.88,No,
+ORD-000921,Jamie Calder,customer920@example.com,17/08/2024,West,Training,17.0,£76.26,Yes,
+ORD-001334,Taylor Calder,customer1333@example.com,06/11/2024,unknown,Software,6.0,£96.66,Yes,
+ORD-000301,Jordan Fenwick,customer300@example.com,14/07/2024,East,Services,17.0,£181.13,No,
+ORD-001436,Casey Hollis,customer1435@example.com,02/04/2024,South,Training,18.0,"£1,359.63",No,
+ORD-000991,Taylor Fenwick,customer990@example.com,09/05/2024,East,Training,9.0,£131.04,No,
+ORD-000640,Casey Marlow,customer639@example.com,09/06/2024,north ,Services,9.0,£363.67,Yes,
+ORD-000564,Sam Ashford,customer563@example.com,05/05/2024,North,Services,6.0,£143.76,Yes,
+ORD-001264,Jordan Hollis,customer1263@example.com,25/02/2024,North,Software,8.0,£33.28,Yes,
+ORD-000079,Jamie Fenwick,customer78@example.com,24/05/2024,West,Hardware,13.0,£48.22,Yes,
+ORD-000519,Morgan Brook,customer518@example.com,08/02/2024,East,Hardware,3.0,£239.16,Yes,
+ORD-001079,Jamie Calder,customer1078@example.com,12/12/2024,West,Hardware,11.0,£459.03,No,Customer asked for delivery updates by email
+ORD-000727,Morgan Marlow,customer726@example.com,07/03/2024,North,Hardware,,£130.37,Yes,
+ORD-000229,Jamie Hollis,customer228@example.com,03/02/2025,West,Hardware,7.0,£319.55,Yes,
+ORD-000819,Sam Calder,customer818@example.com,14/01/2025,East,Services,14.0,£643.77,No,
+ORD-001077,Riley Brook,customer1076@example.com,27/05/2025,West,Hardware,4.0,£135.18,No,
+ORD-000051,Casey Calder,customer50@example.com,27/05/2025,unknown,Services,5.0,£676.98,No,Customer asked for delivery updates by email
+ORD-000030,Taylor Fenwick,customer29@example.com,07/07/2024,East,Software,17.0,£221.12,Yes,Customer asked for delivery updates by email
+ORD-000634,Sam Brook,customer633@example.com,03/07/2024,East,Software,3.0,£299.46,No,
+ORD-000657,Taylor Calder,customer656@example.com,30/07/2024,North,Hardware,19.0,£694.48,Yes,Customer asked for delivery updates by email
+ORD-000562,Riley Ashford,customer561@example.com,24/12/2024,South,Training,5.0,£144.47,Yes,
+ORD-001347,Riley Brook,customer1346@example.com,01/06/2024,East,Training,4.0,£72.71,Yes,
+ORD-000841,Casey Ashford,customer840@example.com,14/06/2024,West,Hardware,11.0,£262.05,No,
+ORD-000226,Riley Ashford,customer225@example.com,22/07/2024,North,Software,13.0,£594.00,Yes,
+ORD-001144,Riley Brook,customer1143@example.com,03/03/2024,South,Hardware,,£143.19,No,Customer asked for delivery updates by email
+ORD-000204,Sam Brook,customer203@example.com,03/10/2024,East,Hardware,17.0,£66.93,No,
+ORD-000445,Morgan Brook,customer444@example.com,31/01/2024,South,Software,9.0,£97.45,No,Customer asked for delivery updates by email
+ORD-000372,Jordan Ashford,customer371@example.com,04/10/2024,South,Training,19.0,£654.04,Yes,
+ORD-000033,Jamie Ashford,customer32@example.com,12/06/2025,East,Services,2.0,£151.38,Yes,
+ORD-001130,Jamie Brook,customer1129@example.com,17/02/2025,West,Hardware,13.0,£86.43,No,
+ORD-001216,Taylor Hollis,customer1215@example.com,11/06/2025,North,Training,6.0,"£1,286.56",No,
+ORD-000966,Riley Fenwick,customer965@example.com,01/03/2025,North,Hardware,8.0,£82.57,Yes,
+ORD-001394,Taylor Hollis,customer1393@example.com,20/02/2025,North,Software,13.0,"£1,098.63",Yes,Customer asked for delivery updates by email
+ORD-000894,Morgan Brook,customer893@example.com,30/03/2024,South,Training,19.0,£287.66,Yes,
+ORD-000669,Morgan Brook,customer668@example.com,13/03/2024,North,Services,5.0,£22.35,Yes,Customer asked for delivery updates by email
+ORD-001215,Casey Marlow,customer1214@example.com,04/02/2025,West,Training,13.0,£47.06,No,Customer asked for delivery updates by email
+ORD-001239,Jordan Hollis,customer1238@example.com,02/05/2024,North,Training,9.0,£381.07,Yes,
+ORD-000959,Taylor Fenwick,customer958@example.com,20/07/2024,West,Services,,£217.52,No,Customer asked for delivery updates by email
+ORD-000335,Taylor Marlow,customer334@example.com,03/02/2025,South,Services,12.0,"£1,028.48",Yes,
+ORD-000383,Jordan Fenwick,customer382@example.com,25/04/2025,South,Training,4.0,£132.04,Yes,Customer asked for delivery updates by email
+ORD-001146,Alex Calder,customer1145@example.com,25/05/2024,East,Hardware,,£334.38,Yes,
+ORD-001279,Alex Calder,customer1278@example.com,16/05/2024,North,Training,5.0,£59.40,Yes,Customer asked for delivery updates by email
+ORD-000373,Morgan Marlow,customer372@example.com,19/05/2025,North,Training,18.0,£952.72,No,Customer asked for delivery updates by email
+ORD-000152,Riley Hollis,customer151@example.com,29/03/2024,North,Services,12.0,£374.89,Yes,
+ORD-000960,Jordan Ashford,customer959@example.com,13/06/2025,West,Hardware,19.0,£375.65,No,
+ORD-000779,Riley Marlow,customer778@example.com,07/11/2024,South,Training,3.0,£297.77,No,
+ORD-000223,Morgan Fenwick,customer222@example.com,22/05/2024,West,Services,6.0,£429.84,No,
+ORD-000004,Riley Brook,customer3@example.com,26/01/2025,West,Hardware,3.0,£68.63,No,Customer asked for delivery updates by email
+ORD-000387,Riley Marlow,customer386@example.com,02/04/2025,North,Training,11.0,£304.64,Yes,
+ORD-000703,Riley Fenwick,customer702@example.com,24/05/2024,West,Hardware,6.0,£743.66,No,
+ORD-000643,Jamie Fenwick,customer642@example.com,25/01/2024,North,Hardware,18.0,£148.61,No,Customer asked for delivery updates by email
+ORD-000430,Morgan Fenwick,customer429@example.com,25/09/2024,South,Services,7.0,£86.54,No,
+ORD-001196,Jamie Fenwick,customer1195@example.com,01/04/2025,North,Services,18.0,£45.46,Yes,
+ORD-001356,Jordan Marlow,customer1355@example.com,05/12/2024,North,Hardware,12.0,£280.65,No,
+ORD-001305,Jordan Hollis,customer1304@example.com,17/07/2024,West,Training,8.0,£348.63,Yes,
+ORD-000446,Casey Calder,customer445@example.com,26/02/2025,West,Services,3.0,£288.32,No,Customer asked for delivery updates by email
+ORD-000855,Sam Marlow,customer854@example.com,20/05/2024,South,Training,16.0,£448.42,Yes,
+ORD-001459,Casey Marlow,customer1458@example.com,13/11/2024,SOUTH,Training,16.0,£155.21,Yes,
+ORD-000042,Jamie Marlow,customer41@example.com,02/01/2024,East,Hardware,4.0,£225.74,No,
+ORD-000834,Jordan Fenwick,customer833@example.com,02/02/2025,East,Software,1.0,£80.90,No,
+ORD-000114,Taylor Marlow,customer113@example.com,08/04/2025,SOUTH,Software,17.0,£254.00,No,Customer asked for delivery updates by email
+ORD-000049,Casey Fenwick,customer48@example.com,12/12/2024,SOUTH,Training,17.0,£65.47,No,Customer asked for delivery updates by email
+ORD-000290,Casey Marlow,customer289@example.com,04/07/2024,North,Hardware,9.0,£396.59,No,
+ORD-001022,Jordan Brook,customer1021@example.com,18/04/2024,West,Software,,£277.61,No,Customer asked for delivery updates by email
+ORD-000207,Sam Hollis,customer206@example.com,23/11/2024,north ,Training,3.0,£314.96,No,Customer asked for delivery updates by email
+ORD-000974,Jamie Calder,customer973@example.com,08/05/2024,South,Software,9.0,£357.59,No,
+ORD-000633,Morgan Ashford,customer632@example.com,20/03/2024,North,Hardware,16.0,£285.12,No,
+ORD-000776,Taylor Ashford,customer775@example.com,13/07/2024,South,Training,6.0,£218.70,No,
+ORD-000890,Sam Ashford,customer889@example.com,09/05/2025,South,Hardware,9.0,£158.55,Yes,
+ORD-000900,Alex Ashford,customer899@example.com,12/11/2024,East,Software,14.0,£420.17,Yes,Customer asked for delivery updates by email
+ORD-000833,Taylor Brook,customer832@example.com,06/05/2024,north ,Hardware,2.0,£369.18,No,Customer asked for delivery updates by email
+ORD-000684,Morgan Hollis,customer683@example.com,01/02/2025,East,Services,10.0,£693.07,No,
+ORD-001380,Riley Hollis,customer1379@example.com,29/03/2025,unknown,Software,18.0,"£1,357.79",Yes,
+ORD-000618,Alex Ashford,customer617@example.com,03/05/2025,North,Training,1.0,£165.68,No,
+ORD-000686,Taylor Brook,customer685@example.com,28/06/2024,West,Services,6.0,£154.44,No,
+ORD-000870,Casey Brook,customer869@example.com,19/12/2024,East,Hardware,7.0,£419.50,Yes,
+ORD-000674,Riley Marlow,customer673@example.com,23/05/2025,East,Hardware,16.0,£53.59,No,
+ORD-000750,Morgan Ashford,customer749@example.com,27/02/2025,SOUTH,Services,13.0,£250.78,Yes,Customer asked for delivery updates by email
+ORD-001003,Alex Fenwick,customer1002@example.com,03/05/2025,West,Software,9.0,£126.78,No,Customer asked for delivery updates by email
+ORD-001080,Morgan Marlow,customer1079@example.com,02/03/2025,South,Software,11.0,£376.26,No,
+ORD-000409,Alex Brook,customer408@example.com,05/11/2024,East,Software,1.0,£252.67,No,
+ORD-000630,Jordan Ashford,customer629@example.com,07/07/2024,West,Software,15.0,£403.83,Yes,
+ORD-001399,Riley Brook,customer1398@example.com,05/02/2025,North,Hardware,6.0,"£1,865.44",Yes,Customer asked for delivery updates by email
+ORD-000647,Sam Hollis,customer646@example.com,05/04/2025,West,Training,3.0,£239.44,No,
+ORD-000140,Jamie Marlow,customer139@example.com,22/05/2024,unknown,Hardware,13.0,£117.22,Yes,
+ORD-001126,Casey Hollis,customer1125@example.com,16/02/2024,West,Services,1.0,£384.24,No,
+ORD-000914,Jordan Calder,customer913@example.com,08/03/2025,West,Software,7.0,£164.65,Yes,
+ORD-000166,Jamie Calder,customer165@example.com,31/12/2024,South,Hardware,4.0,£50.78,Yes,
+ORD-001101,Taylor Marlow,customer1100@example.com,15/05/2024,West,Services,18.0,£50.87,No,Customer asked for delivery updates by email
+ORD-000813,Taylor Marlow,customer812@example.com,27/03/2025,South,Software,19.0,£118.42,No,
+ORD-000215,Sam Hollis,customer214@example.com,20/02/2025,North,Training,12.0,£532.00,No,Customer asked for delivery updates by email
+ORD-000132,Riley Fenwick,customer131@example.com,10/04/2025,West,Software,15.0,£171.83,Yes,Customer asked for delivery updates by email
+ORD-000315,Riley Calder,customer314@example.com,21/12/2024,South,Services,10.0,£264.27,No,
+ORD-000139,Jamie Fenwick,customer138@example.com,20/05/2025,north ,Hardware,1.0,£259.27,Yes,
+ORD-001201,Casey Ashford,customer1200@example.com,07/08/2024,East,Training,9.0,"£2,376.09",No,
+ORD-000417,Sam Marlow,customer416@example.com,24/04/2024,East,Training,19.0,£692.03,No,
+ORD-001030,Taylor Calder,customer1029@example.com,25/01/2024,South,Services,10.0,£340.82,No,
+ORD-000039,Morgan Hollis,customer38@example.com,24/04/2025,South,Services,6.0,£547.31,No,
+ORD-000054,Casey Calder,customer53@example.com,16/07/2024,South,Training,3.0,£151.49,No,Customer asked for delivery updates by email
+ORD-000707,Taylor Fenwick,customer706@example.com,06/02/2025,unknown,Hardware,10.0,£255.04,No,
+ORD-000137,Sam Marlow,customer136@example.com,18/01/2024,South,Services,7.0,£212.65,No,Customer asked for delivery updates by email
+ORD-001385,Alex Marlow,customer1384@example.com,16/05/2025,South,Hardware,6.0,£152.93,Yes,Customer asked for delivery updates by email
+ORD-000794,Jordan Fenwick,customer793@example.com,06/01/2025,West,Services,4.0,£115.17,Yes,
+ORD-000036,Jamie Brook,customer35@example.com,11/04/2025,South,Services,18.0,£344.55,Yes,Customer asked for delivery updates by email
+ORD-000026,Sam Fenwick,customer25@example.com,14/05/2025,West,Software,18.0,£31.37,No,
+ORD-000658,Taylor Brook,customer657@example.com,30/05/2024,West,Training,,£214.11,Yes,
+ORD-000450,Taylor Hollis,customer449@example.com,20/04/2024,East,Training,5.0,£94.68,No,
+ORD-000579,Jordan Hollis,customer578@example.com,28/06/2024,North,Hardware,17.0,£712.71,Yes,
+ORD-000303,Riley Hollis,customer302@example.com,27/07/2024,West,Hardware,15.0,£269.73,No,
+ORD-001423,Taylor Marlow,customer1422@example.com,04/11/2024,South,Training,3.0,£737.33,Yes,Customer asked for delivery updates by email
+ORD-001476,Riley Fenwick,customer1475@example.com,27/01/2025,East,Hardware,1.0,£165.57,No,
+ORD-001166,Jordan Hollis,customer1165@example.com,09/11/2024,North,Services,11.0,£346.54,Yes,Customer asked for delivery updates by email
+ORD-001053,Alex Fenwick,customer1052@example.com,15/02/2025,North,Training,9.0,£282.45,No,Customer asked for delivery updates by email
+ORD-001194,Sam Calder,customer1193@example.com,13/01/2024,West,Software,8.0,£36.91,No,
+ORD-000778,Jordan Fenwick,customer777@example.com,10/02/2025,East,Services,2.0,£226.45,No,
+ORD-000331,Morgan Fenwick,customer330@example.com,08/08/2024,South,Services,7.0,£138.79,No,Customer asked for delivery updates by email
+ORD-000245,Morgan Ashford,customer244@example.com,02/04/2025,East,Software,14.0,£143.15,No,
+ORD-000104,Alex Fenwick,customer103@example.com,15/10/2024,South,Training,18.0,£94.51,No,Customer asked for delivery updates by email
+ORD-000277,Taylor Ashford,customer276@example.com,08/11/2024,West,Services,6.0,£546.72,No,
+ORD-000394,Jamie Hollis,customer393@example.com,12/08/2024,North,Training,19.0,£303.25,No,
+ORD-000111,Morgan Hollis,customer110@example.com,17/04/2025,West,Training,8.0,£132.02,No,Customer asked for delivery updates by email
+ORD-000589,Taylor Fenwick,customer588@example.com,20/04/2025,South,Training,6.0,£319.50,No,
+ORD-000160,Sam Ashford,customer159@example.com,23/05/2025,West,Software,13.0,£183.51,Yes,
+ORD-000971,Jamie Brook,customer970@example.com,03/03/2025,West,Services,,£254.73,No,Customer asked for delivery updates by email
+ORD-000748,Jordan Ashford,customer747@example.com,25/05/2024,East,Services,10.0,£155.58,No,
+ORD-001180,Taylor Ashford,customer1179@example.com,21/03/2025,South,Software,19.0,£567.70,No,Customer asked for delivery updates by email
+ORD-001112,Riley Fenwick,customer1111@example.com,29/12/2024,north ,Services,18.0,£279.53,No,
+ORD-000661,Riley Brook,customer660@example.com,12/03/2024,West,Training,18.0,£153.29,No,
+ORD-001162,Alex Calder,customer1161@example.com,22/04/2024,East,Software,6.0,£474.04,Yes,
+ORD-000340,Sam Ashford,customer339@example.com,07/06/2024,West,Services,3.0,£326.29,No,Customer asked for delivery updates by email
+ORD-000330,Sam Brook,customer329@example.com,21/01/2024,East,Hardware,7.0,"£1,928.59",Yes,
+ORD-000134,Sam Brook,customer133@example.com,21/09/2024,South,Software,15.0,£275.06,Yes,
+ORD-000638,Morgan Fenwick,customer637@example.com,25/05/2025,East,Hardware,12.0,£65.75,No,
+ORD-000168,Taylor Fenwick,customer167@example.com,26/05/2024,North,Software,15.0,£423.03,No,
+ORD-001398,Casey Hollis,customer1397@example.com,09/04/2024,South,Services,13.0,£273.49,Yes,
+ORD-000928,Casey Fenwick,customer927@example.com,24/09/2024,North,Hardware,9.0,£192.85,No,Customer asked for delivery updates by email
+ORD-000861,Riley Fenwick,customer860@example.com,25/05/2025,East,Hardware,18.0,£400.62,Yes,
+ORD-001021,Jamie Fenwick,customer1020@example.com,19/11/2024,South,Hardware,10.0,£814.65,No,
+ORD-001483,Taylor Brook,customer1482@example.com,06/02/2024,North,Services,9.0,£277.27,No,
+ORD-000025,Taylor Ashford,customer24@example.com,12/03/2024,West,Software,1.0,£157.89,No,
+ORD-000807,Alex Marlow,customer806@example.com,02/02/2024,South,Software,17.0,£933.13,No,
+ORD-001414,Morgan Brook,customer1413@example.com,12/01/2024,North,Training,13.0,£329.34,No,Customer asked for delivery updates by email
+ORD-000444,Jordan Marlow,customer443@example.com,14/05/2024,South,Hardware,14.0,£550.79,No,
+ORD-000151,Casey Brook,customer150@example.com,19/10/2024,North,Services,,"£1,795.31",No,Customer asked for delivery updates by email
+ORD-001310,Jordan Fenwick,customer1309@example.com,27/07/2024,North,Services,16.0,£275.78,No,
+ORD-000095,Taylor Brook,customer94@example.com,10/12/2024,East,Hardware,1.0,£393.80,No,
+ORD-001355,Casey Ashford,customer1354@example.com,17/04/2024,West,Software,17.0,£429.20,No,Customer asked for delivery updates by email
+ORD-000218,Taylor Hollis,customer217@example.com,30/08/2024,North,Hardware,18.0,£443.68,Yes,
+ORD-000382,Riley Brook,customer381@example.com,13/01/2024,West,Hardware,17.0,£911.12,Yes,
+ORD-001048,Riley Hollis,customer1047@example.com,26/03/2024,West,Services,14.0,£435.25,Yes,
+ORD-000781,Taylor Hollis,customer780@example.com,20/01/2025,South,Software,14.0,£129.53,No,
+ORD-000901,Jamie Brook,customer900@example.com,16/08/2024,South,Services,5.0,£121.18,Yes,Customer asked for delivery updates by email
+ORD-001437,Morgan Calder,customer1436@example.com,29/03/2025,South,Services,17.0,£188.04,No,
+ORD-000865,Morgan Brook,customer864@example.com,06/03/2024,South,Services,19.0,£445.36,Yes,
+ORD-000293,Alex Hollis,customer292@example.com,23/06/2025,East,Services,13.0,£189.12,No,
+ORD-000713,Riley Fenwick,customer712@example.com,23/11/2024,South,Hardware,1.0,£267.57,No,
+ORD-000101,Taylor Marlow,customer100@example.com,05/12/2024,north ,Training,5.0,£266.03,Yes,
+ORD-001050,Taylor Fenwick,customer1049@example.com,22/11/2024,South,Hardware,12.0,£765.65,Yes,Customer asked for delivery updates by email
+ORD-000784,Jordan Marlow,customer783@example.com,16/08/2024,North,Software,13.0,£27.33,No,
+ORD-001207,Sam Brook,customer1206@example.com,19/08/2024,north ,Hardware,13.0,£285.12,No,
+ORD-000490,Jordan Marlow,customer489@example.com,09/08/2024,South,Services,4.0,£465.11,No,
+ORD-000701,Morgan Fenwick,customer700@example.com,24/01/2024,East,Training,13.0,£62.29,No,
+ORD-001156,Taylor Calder,customer1155@example.com,04/02/2025,West,Software,,£533.46,Yes,
+ORD-000751,Taylor Calder,customer750@example.com,29/06/2024,North,Training,10.0,£100.56,No,Customer asked for delivery updates by email
+ORD-000963,Jordan Ashford,customer962@example.com,17/02/2025,West,Hardware,19.0,£220.92,Yes,Customer asked for delivery updates by email
+ORD-001013,Jamie Ashford,customer1012@example.com,23/08/2024,South,Hardware,19.0,£951.78,No,
+ORD-000243,Jamie Calder,customer242@example.com,26/08/2024,North,Training,4.0,£426.18,Yes,Customer asked for delivery updates by email
+ORD-000169,Taylor Brook,customer168@example.com,25/03/2024,West,Training,18.0,£137.51,No,
+ORD-000074,Alex Fenwick,customer73@example.com,08/09/2024,North,Services,18.0,£261.15,Yes,
+ORD-000560,Taylor Ashford,customer559@example.com,13/04/2025,South,Software,2.0,£113.58,Yes,Customer asked for delivery updates by email
+ORD-001320,Alex Calder,customer1319@example.com,20/10/2024,north ,Hardware,9.0,£385.25,No,
+ORD-001496,Alex Hollis,customer1495@example.com,12/04/2025,South,Software,10.0,£754.47,Yes,
+ORD-001271,Morgan Fenwick,customer1270@example.com,26/05/2024,unknown,Services,,£405.10,Yes,
+ORD-000119,Riley Calder,customer118@example.com,05/04/2025,unknown,Hardware,13.0,£563.58,No,
+ORD-001139,Riley Hollis,customer1138@example.com,07/07/2024,North,Hardware,11.0,£158.38,No,Customer asked for delivery updates by email
+ORD-000521,Taylor Calder,customer520@example.com,15/05/2024,East,Software,8.0,£454.67,Yes,
+ORD-000714,Riley Hollis,customer713@example.com,16/10/2024,West,Software,7.0,"£2,118.19",No,Customer asked for delivery updates by email
+ORD-000993,Morgan Hollis,customer992@example.com,07/05/2024,North,Software,13.0,£155.83,No,
+ORD-000006,Jordan Marlow,customer5@example.com,26/02/2024,unknown,Hardware,13.0,£180.14,Yes,
+ORD-000255,Sam Brook,customer254@example.com,11/07/2024,South,Training,11.0,£267.99,No,
+ORD-001094,Casey Marlow,customer1093@example.com,08/04/2024,South,Hardware,19.0,£396.63,Yes,
+ORD-001039,Taylor Marlow,customer1038@example.com,18/08/2024,South,Hardware,17.0,£254.96,Yes,Customer asked for delivery updates by email
+ORD-000384,Jamie Ashford,customer383@example.com,25/05/2024,East,Training,13.0,£609.89,Yes,
+ORD-001103,Jordan Brook,customer1102@example.com,28/05/2024,North,Hardware,11.0,£256.22,Yes,Customer asked for delivery updates by email
+ORD-000517,Sam Ashford,customer516@example.com,22/05/2024,South,Training,12.0,£303.83,No,
+ORD-000055,Morgan Brook,customer54@example.com,13/03/2024,South,Hardware,1.0,£101.61,No,
+ORD-000468,Alex Hollis,customer467@example.com,20/08/2024,East,Hardware,12.0,£138.35,Yes,
+ORD-000267,Casey Marlow,customer266@example.com,25/09/2024,South,Services,7.0,£96.58,Yes,
+ORD-001034,Riley Ashford,customer1033@example.com,25/07/2024,north ,Software,6.0,£498.64,No,
+ORD-000584,Jordan Brook,customer583@example.com,04/09/2024,unknown,Software,5.0,£46.83,Yes,
+ORD-000767,Riley Brook,customer766@example.com,05/09/2024,South,Software,19.0,£378.23,No,
+ORD-000538,Alex Brook,customer537@example.com,30/03/2025,West,Training,7.0,£118.17,Yes,
+ORD-001442,Sam Brook,customer1441@example.com,18/04/2025,North,Hardware,14.0,"£1,003.27",No,
+ORD-000060,Taylor Fenwick,customer59@example.com,06/02/2024,West,Software,4.0,£106.95,No,Customer asked for delivery updates by email
+ORD-001178,Jordan Marlow,customer1177@example.com,26/01/2025,north ,Hardware,11.0,£206.48,Yes,Customer asked for delivery updates by email
+ORD-000167,Sam Fenwick,customer166@example.com,20/04/2025,South,Software,13.0,£421.89,No,
+ORD-001266,Taylor Ashford,customer1265@example.com,08/09/2024,North,Services,17.0,£223.94,No,
+ORD-000816,Sam Hollis,customer815@example.com,05/02/2025,South,Training,11.0,£450.50,Yes,Customer asked for delivery updates by email
+ORD-000332,Jamie Calder,customer331@example.com,01/09/2024,East,Hardware,3.0,£78.10,Yes,
+ORD-000248,Sam Fenwick,customer247@example.com,27/12/2024,South,Services,16.0,£631.28,No,Customer asked for delivery updates by email
+ORD-000374,Jamie Marlow,customer373@example.com,14/01/2025,North,Hardware,12.0,£659.06,No,
+ORD-001205,Taylor Marlow,customer1204@example.com,16/03/2024,South,Software,5.0,£83.11,Yes,Customer asked for delivery updates by email
+ORD-000500,Alex Brook,customer499@example.com,31/07/2024,North,Software,19.0,"£1,065.58",No,
+ORD-001208,Casey Ashford,customer1207@example.com,10/10/2024,North,Training,13.0,"£2,043.43",No,
+ORD-001181,Taylor Calder,customer1180@example.com,20/03/2024,North,Hardware,9.0,£251.34,Yes,
+ORD-000637,Jamie Brook,customer636@example.com,15/03/2025,West,Hardware,2.0,£171.85,No,
+ORD-000617,Jamie Brook,customer616@example.com,29/01/2024,North,Software,12.0,£223.93,Yes,
+ORD-001371,Taylor Hollis,customer1370@example.com,19/06/2024,unknown,Hardware,,£509.03,No,
+ORD-001175,Riley Marlow,customer1174@example.com,30/06/2024,North,Training,,£84.91,No,Customer asked for delivery updates by email
+ORD-000567,Morgan Brook,customer566@example.com,13/01/2025,South,Training,16.0,£83.01,No,
+ORD-000235,Sam Ashford,customer234@example.com,02/03/2025,north ,Software,5.0,£783.65,No,
+ORD-000627,Jordan Hollis,customer626@example.com,21/01/2024,North,Training,13.0,£93.76,Yes,Customer asked for delivery updates by email
+ORD-000431,Jamie Hollis,customer430@example.com,13/07/2024,North,Services,5.0,£144.42,No,Customer asked for delivery updates by email
+ORD-001011,Jamie Marlow,customer1010@example.com,25/09/2024,North,Services,13.0,£103.05,No,Customer asked for delivery updates by email
+ORD-001365,Taylor Calder,customer1364@example.com,26/03/2025,East,Hardware,6.0,£306.59,No,Customer asked for delivery updates by email
+ORD-000192,Jamie Fenwick,customer191@example.com,06/04/2025,North,Services,11.0,£386.13,Yes,Customer asked for delivery updates by email
+ORD-001189,Riley Calder,customer1188@example.com,07/04/2025,East,Services,6.0,£191.99,No,
+ORD-001176,Jordan Brook,customer1175@example.com,05/07/2024,north ,Training,6.0,£90.43,Yes,
+ORD-000436,Casey Ashford,customer435@example.com,07/08/2024,north ,Software,8.0,£94.55,No,
+ORD-000837,Jamie Hollis,customer836@example.com,16/04/2025,South,Hardware,1.0,£421.21,Yes,
+ORD-001256,Riley Brook,customer1255@example.com,07/04/2025,West,Software,1.0,£89.60,Yes,Customer asked for delivery updates by email
+ORD-001017,Riley Fenwick,customer1016@example.com,26/01/2025,West,Training,19.0,£281.60,Yes,
+ORD-000185,Riley Marlow,customer184@example.com,07/01/2024,East,Training,14.0,£70.07,No,
+ORD-000688,Taylor Calder,customer687@example.com,06/09/2024,north ,Hardware,15.0,£247.86,Yes,
+ORD-000639,Jordan Calder,customer638@example.com,01/10/2024,North,Services,12.0,£254.28,Yes,Customer asked for delivery updates by email
+ORD-000570,Riley Calder,customer569@example.com,11/05/2025,SOUTH,Software,18.0,£57.29,No,Customer asked for delivery updates by email
+ORD-000934,Taylor Fenwick,customer933@example.com,24/07/2024,North,Software,17.0,£119.75,No,
+ORD-001170,Morgan Fenwick,customer1169@example.com,22/01/2024,North,Services,11.0,£26.66,Yes,Customer asked for delivery updates by email
+ORD-000534,Jamie Hollis,customer533@example.com,06/01/2025,North,Hardware,8.0,£286.21,Yes,Customer asked for delivery updates by email
+ORD-001411,Sam Hollis,customer1410@example.com,26/02/2024,East,Services,7.0,£730.42,No,
+ORD-000927,Sam Hollis,customer926@example.com,16/07/2024,North,Services,3.0,£150.32,Yes,
+ORD-000743,Riley Hollis,customer742@example.com,23/03/2025,West,Hardware,9.0,£215.75,Yes,Customer asked for delivery updates by email
+ORD-000197,Alex Ashford,customer196@example.com,08/10/2024,South,Software,13.0,"£1,257.42",No,Customer asked for delivery updates by email
+ORD-001127,Alex Marlow,customer1126@example.com,16/04/2024,South,Software,,"£1,080.99",Yes,Customer asked for delivery updates by email
+ORD-000496,Sam Ashford,customer495@example.com,26/04/2025,West,Hardware,7.0,£43.38,No,Customer asked for delivery updates by email
+ORD-000592,Taylor Fenwick,customer591@example.com,19/03/2025,West,Services,,£131.48,Yes,
+ORD-000937,Taylor Marlow,customer936@example.com,01/03/2025,North,Hardware,9.0,£322.08,Yes,
+ORD-001042,Jordan Brook,customer1041@example.com,17/03/2025,West,Software,14.0,£271.47,Yes,
+ORD-000980,Riley Hollis,customer979@example.com,25/05/2025,East,Hardware,7.0,"£1,079.08",No,
+ORD-000381,Riley Ashford,customer380@example.com,31/01/2024,East,Services,19.0,£182.38,Yes,
+ORD-000028,Riley Marlow,customer27@example.com,17/11/2024,North,Software,4.0,£74.11,Yes,Customer asked for delivery updates by email
+ORD-000396,Jordan Brook,customer395@example.com,16/12/2024,South,Services,8.0,£179.67,Yes,
+ORD-000321,Jamie Marlow,customer320@example.com,13/04/2024,North,Training,12.0,£258.07,No,Customer asked for delivery updates by email
+ORD-000148,Sam Calder,customer147@example.com,25/03/2025,West,Services,5.0,£197.25,No,
+ORD-000798,Riley Fenwick,customer797@example.com,03/06/2025,West,Services,5.0,£91.44,No,Customer asked for delivery updates by email
+ORD-000624,Riley Brook,customer623@example.com,09/01/2025,South,Hardware,15.0,£214.36,Yes,Customer asked for delivery updates by email
+ORD-000239,Sam Fenwick,customer238@example.com,28/04/2024,East,Services,10.0,£183.20,No,
+ORD-001010,Alex Hollis,customer1009@example.com,31/10/2024,South,Software,13.0,£257.46,Yes,
+ORD-000911,Taylor Hollis,customer910@example.com,24/06/2024,north ,Software,10.0,£150.41,No,
+ORD-000896,Casey Hollis,customer895@example.com,16/02/2025,West,Software,7.0,£602.68,No,
+ORD-001336,Casey Hollis,customer1335@example.com,15/02/2025,North,Software,13.0,£306.96,No,
+ORD-000107,Alex Fenwick,customer106@example.com,23/04/2025,North,Services,11.0,£307.43,Yes,Customer asked for delivery updates by email
+ORD-000351,Casey Brook,customer350@example.com,02/04/2025,East,Services,19.0,"£2,610.16",Yes,
+ORD-000651,Morgan Hollis,customer650@example.com,03/01/2024,South,Services,,£790.49,No,Customer asked for delivery updates by email
+ORD-000390,Jamie Hollis,customer389@example.com,02/05/2024,SOUTH,Services,3.0,£46.64,No,
+ORD-001005,Morgan Brook,customer1004@example.com,11/08/2024,North,Hardware,6.0,£249.18,Yes,
+ORD-001118,Jamie Fenwick,customer1117@example.com,23/04/2024,West,Software,11.0,£61.16,No,
+ORD-000555,Jordan Brook,customer554@example.com,26/03/2025,North,Hardware,11.0,£75.24,No,
+ORD-001440,Casey Brook,customer1439@example.com,13/05/2025,unknown,Training,18.0,"£1,079.12",No,
+ORD-000171,Riley Calder,customer170@example.com,06/02/2024,South,Services,6.0,£302.76,Yes,
+ORD-001254,Morgan Ashford,customer1253@example.com,06/04/2024,north ,Software,19.0,£118.31,No,Customer asked for delivery updates by email
+ORD-000307,Sam Calder,customer306@example.com,22/02/2024,South,Training,4.0,£168.31,Yes,Customer asked for delivery updates by email
+ORD-000416,Alex Hollis,customer415@example.com,17/05/2024,North,Services,2.0,£601.43,No,
+ORD-001486,Casey Brook,customer1485@example.com,26/12/2024,West,Hardware,8.0,£200.60,Yes,Customer asked for delivery updates by email
+ORD-001297,Riley Fenwick,customer1296@example.com,12/01/2025,South,Training,,£522.93,Yes,Customer asked for delivery updates by email
+ORD-000429,Alex Hollis,customer428@example.com,07/04/2024,West,Hardware,16.0,"£1,599.78",No,
+ORD-000187,Sam Ashford,customer186@example.com,29/05/2024,South,Training,9.0,£288.78,No,
+ORD-001006,Alex Fenwick,customer1005@example.com,23/05/2025,North,Hardware,9.0,£90.77,No,
+ORD-000909,Jordan Ashford,customer908@example.com,18/01/2025,South,Hardware,15.0,£79.36,No,Customer asked for delivery updates by email
+ORD-000270,Riley Hollis,customer269@example.com,22/02/2025,West,Hardware,7.0,£145.22,Yes,Customer asked for delivery updates by email
+ORD-000868,Casey Fenwick,customer867@example.com,26/10/2024,South,Software,19.0,£104.82,Yes,
+ORD-000631,Morgan Fenwick,customer630@example.com,14/11/2024,North,Software,16.0,£938.55,Yes,Customer asked for delivery updates by email
+ORD-000951,Riley Fenwick,customer950@example.com,03/03/2025,West,Services,15.0,£152.86,Yes,Customer asked for delivery updates by email
+ORD-000163,Riley Marlow,customer162@example.com,26/04/2024,West,Services,12.0,£116.11,Yes,
+ORD-000414,Sam Calder,customer413@example.com,28/03/2025,West,Hardware,11.0,£45.55,No,Customer asked for delivery updates by email
+ORD-001345,Casey Ashford,customer1344@example.com,15/05/2025,South,Services,16.0,£90.16,No,Customer asked for delivery updates by email
+ORD-000096,Taylor Hollis,customer95@example.com,17/03/2025,West,Services,12.0,£106.71,No,
+ORD-000099,Riley Ashford,customer98@example.com,15/04/2024,West,Services,16.0,£211.45,Yes,
+ORD-001031,Riley Fenwick,customer1030@example.com,10/09/2024,South,Software,,£298.92,Yes,
+ORD-000877,Morgan Hollis,customer876@example.com,23/06/2024,West,Hardware,15.0,"£1,201.93",No,Customer asked for delivery updates by email
+ORD-000818,Taylor Calder,customer817@example.com,10/05/2025,West,Software,19.0,£800.18,No,Customer asked for delivery updates by email
+ORD-000823,Riley Hollis,customer822@example.com,01/04/2024,West,Training,2.0,£739.55,No,
+ORD-000208,Taylor Marlow,customer207@example.com,26/04/2024,West,Training,17.0,£377.99,Yes,
+ORD-000975,Casey Calder,customer974@example.com,24/04/2025,East,Training,1.0,£130.37,Yes,
+ORD-000687,Jordan Hollis,customer686@example.com,11/03/2024,North,Hardware,14.0,£382.86,Yes,
+ORD-000873,Morgan Ashford,customer872@example.com,16/06/2024,South,Software,2.0,£771.01,Yes,
+ORD-000246,Morgan Calder,customer245@example.com,14/03/2025,North,Services,17.0,£64.96,Yes,Customer asked for delivery updates by email
+ORD-000230,Casey Hollis,customer229@example.com,25/09/2024,East,Hardware,,£929.24,No,
+ORD-000907,Sam Ashford,customer906@example.com,25/05/2024,South,Hardware,13.0,£241.85,Yes,Customer asked for delivery updates by email
+ORD-000009,Sam Hollis,customer8@example.com,28/06/2024,North,Services,13.0,£414.13,No,
+ORD-000897,Morgan Hollis,customer896@example.com,21/04/2025,South,Services,18.0,£598.41,Yes,
+ORD-001419,Riley Ashford,customer1418@example.com,05/03/2025,South,Hardware,,£54.88,Yes,
+ORD-001403,Sam Hollis,customer1402@example.com,29/12/2024,North,Services,17.0,£294.29,No,
+ORD-001448,Alex Marlow,customer1447@example.com,01/05/2025,North,Hardware,14.0,£32.35,Yes,Customer asked for delivery updates by email
+ORD-000866,Jamie Ashford,customer865@example.com,12/06/2024,South,Hardware,13.0,£224.45,No,Customer asked for delivery updates by email
+ORD-001339,Jamie Calder,customer1338@example.com,24/10/2024,South,Services,10.0,£668.77,Yes,
+ORD-000792,Jamie Ashford,customer791@example.com,07/10/2024,West,Hardware,8.0,£186.76,No,
+ORD-001023,Riley Calder,customer1022@example.com,12/07/2024,West,Software,12.0,£52.01,No,Customer asked for delivery updates by email
+ORD-000190,Casey Brook,customer189@example.com,29/04/2025,West,Hardware,8.0,£236.03,Yes,
+ORD-000261,Sam Ashford,customer260@example.com,01/08/2024,West,Services,6.0,£187.45,No,
+ORD-000145,Jordan Calder,customer144@example.com,10/12/2024,South,Services,6.0,£711.86,No,Customer asked for delivery updates by email
+ORD-000829,Morgan Brook,customer828@example.com,24/06/2024,West,Software,5.0,£317.67,Yes,Customer asked for delivery updates by email
+ORD-000699,Morgan Fenwick,customer698@example.com,06/03/2025,North,Software,11.0,£129.06,Yes,Customer asked for delivery updates by email
+ORD-000920,Jamie Marlow,customer919@example.com,28/09/2024,West,Hardware,10.0,£573.72,Yes,
+ORD-001411,Sam Hollis,customer1410@example.com,26/02/2024,East,Services,7.0,£730.42,No,
+ORD-000938,Casey Fenwick,customer937@example.com,10/09/2024,north ,Training,1.0,£118.49,No,
+ORD-001036,Alex Marlow,customer1035@example.com,15/05/2025,South,Software,8.0,"£1,622.30",No,
+ORD-001378,Sam Marlow,customer1377@example.com,14/01/2025,South,Software,9.0,£301.84,Yes,
+ORD-000891,Jordan Ashford,customer890@example.com,04/04/2024,North,Hardware,1.0,£408.66,No,
+ORD-000595,Riley Calder,customer594@example.com,27/04/2025,East,Software,17.0,£612.95,No,Customer asked for delivery updates by email
+ORD-000532,Taylor Ashford,customer531@example.com,30/04/2025,north ,Training,6.0,£255.39,No,Customer asked for delivery updates by email
+ORD-000895,Sam Ashford,customer894@example.com,17/06/2025,North,Hardware,17.0,£46.52,No,
+ORD-001484,Sam Ashford,customer1483@example.com,29/04/2024,north ,Training,11.0,£578.89,No,
+ORD-001152,Morgan Fenwick,customer1151@example.com,27/02/2024,North,Software,,£521.25,Yes,
+ORD-000058,Taylor Calder,customer57@example.com,23/12/2024,North,Training,10.0,£80.66,No,
+ORD-001058,Casey Ashford,customer1057@example.com,16/09/2024,South,Hardware,14.0,£204.14,No,
+ORD-001262,Riley Calder,customer1261@example.com,27/08/2024,North,Services,11.0,£730.30,No,Customer asked for delivery updates by email
+ORD-000283,Casey Ashford,customer282@example.com,24/10/2024,north ,Hardware,4.0,£540.68,No,Customer asked for delivery updates by email
+ORD-000935,Alex Ashford,customer934@example.com,09/02/2025,North,Software,17.0,£315.17,Yes,
+ORD-000363,Riley Brook,customer362@example.com,09/08/2024,SOUTH,Services,17.0,£221.29,No,
+ORD-000244,Jamie Fenwick,customer243@example.com,03/04/2025,South,Software,1.0,£503.61,No,
+ORD-000093,Morgan Calder,customer92@example.com,01/07/2024,West,Hardware,19.0,£117.36,No,Customer asked for delivery updates by email
+ORD-001235,Jordan Brook,customer1234@example.com,26/05/2024,West,Hardware,,£162.52,No,Customer asked for delivery updates by email
+ORD-000338,Sam Ashford,customer337@example.com,11/06/2025,West,Hardware,15.0,£180.22,No,
+ORD-001014,Jordan Brook,customer1013@example.com,09/01/2025,West,Software,6.0,£828.65,No,
+ORD-000948,Casey Marlow,customer947@example.com,08/12/2024,West,Hardware,14.0,£538.17,No,Customer asked for delivery updates by email
+ORD-001110,Morgan Calder,customer1109@example.com,31/01/2025,East,Software,18.0,£54.86,No,Customer asked for delivery updates by email
+ORD-000191,Jamie Brook,customer190@example.com,17/02/2024,West,Software,3.0,£821.12,Yes,Customer asked for delivery updates by email
+ORD-000040,Casey Ashford,customer39@example.com,12/04/2024,North,Hardware,18.0,£307.62,No,Customer asked for delivery updates by email
+ORD-000976,Casey Marlow,customer975@example.com,05/04/2024,West,Training,16.0,£197.41,Yes,Customer asked for delivery updates by email
+ORD-000635,Casey Hollis,customer634@example.com,24/05/2024,West,Training,5.0,£277.02,Yes,Customer asked for delivery updates by email
+ORD-000765,Jordan Brook,customer764@example.com,24/07/2024,North,Services,17.0,£755.21,Yes,
+ORD-000724,Morgan Ashford,customer723@example.com,24/05/2025,South,Services,4.0,£56.66,No,Customer asked for delivery updates by email
+ORD-001129,Alex Hollis,customer1128@example.com,07/04/2024,West,Software,2.0,£197.39,Yes,Customer asked for delivery updates by email
+ORD-000064,Jamie Ashford,customer63@example.com,10/12/2024,North,Services,5.0,£85.25,Yes,
+ORD-000234,Taylor Marlow,customer233@example.com,05/03/2025,West,Hardware,16.0,£453.81,No,
+ORD-000677,Jordan Ashford,customer676@example.com,24/10/2024,East,Services,11.0,£218.76,Yes,
+ORD-000106,Casey Calder,customer105@example.com,25/08/2024,South,Training,8.0,£58.31,No,
+ORD-000754,Taylor Ashford,customer753@example.com,10/07/2024,West,Training,14.0,£200.08,Yes,
+ORD-000903,Casey Marlow,customer902@example.com,10/01/2024,North,Hardware,5.0,£96.50,No,
+ORD-000254,Casey Brook,customer253@example.com,12/01/2025,South,Hardware,5.0,£987.10,Yes,
+ORD-000423,Sam Ashford,customer422@example.com,05/12/2024,North,Services,4.0,£340.99,No,
+ORD-000775,Taylor Brook,customer774@example.com,05/01/2025,SOUTH,Services,3.0,£316.22,Yes,Customer asked for delivery updates by email
+ORD-001233,Riley Ashford,customer1232@example.com,11/07/2024,North,Software,,£529.94,Yes,
+ORD-000859,Taylor Marlow,customer858@example.com,29/01/2025,West,Training,3.0,£106.71,No,
+ORD-000925,Casey Calder,customer924@example.com,08/04/2025,West,Services,12.0,£359.02,No,
+ORD-000080,Jordan Ashford,customer79@example.com,13/02/2024,East,Training,5.0,£183.13,No,
+ORD-000990,Morgan Brook,customer989@example.com,21/02/2025,West,Software,,£251.47,No,Customer asked for delivery updates by email
+ORD-001107,Jamie Ashford,customer1106@example.com,09/03/2024,North,Software,9.0,£877.71,Yes,
+ORD-000498,Sam Brook,customer497@example.com,25/02/2024,North,Software,7.0,£449.55,Yes,
+ORD-001463,Jamie Ashford,customer1462@example.com,02/04/2025,East,Hardware,1.0,£132.74,No,
+ORD-000088,Alex Calder,customer87@example.com,18/04/2024,East,Services,,"£1,072.35",Yes,
+ORD-000065,Morgan Calder,customer64@example.com,13/06/2024,north ,Software,16.0,£282.97,Yes,Customer asked for delivery updates by email
+ORD-001295,Riley Ashford,customer1294@example.com,02/12/2024,West,Training,6.0,£106.72,No,Customer asked for delivery updates by email
+ORD-000606,Morgan Brook,customer605@example.com,09/01/2025,North,Hardware,,£404.79,No,
+ORD-000275,Riley Calder,customer274@example.com,09/03/2024,unknown,Training,5.0,£115.69,No,
+ORD-001221,Jordan Hollis,customer1220@example.com,22/04/2025,South,Hardware,15.0,£142.49,Yes,
+ORD-001363,Jordan Hollis,customer1362@example.com,20/01/2024,unknown,Training,6.0,£294.18,No,
+ORD-001445,Taylor Brook,customer1444@example.com,01/08/2024,North,Software,10.0,£192.18,Yes,
+ORD-000154,Jordan Hollis,customer153@example.com,26/07/2024,north ,Software,11.0,£157.62,Yes,
+ORD-000614,Sam Calder,customer613@example.com,06/06/2024,South,Services,1.0,£783.73,Yes,
+ORD-000411,Taylor Hollis,customer410@example.com,01/01/2024,South,Hardware,4.0,£24.38,Yes,Customer asked for delivery updates by email
+ORD-000831,Morgan Hollis,customer830@example.com,19/06/2025,South,Software,15.0,£318.56,No,
+ORD-000913,Jamie Hollis,customer912@example.com,02/03/2024,North,Training,2.0,£290.06,Yes,
+ORD-000518,Sam Hollis,customer517@example.com,02/06/2025,north ,Services,5.0,£160.94,No,
+ORD-000045,Casey Fenwick,customer44@example.com,28/11/2024,East,Hardware,3.0,£261.56,No,
+ORD-000391,Riley Hollis,customer390@example.com,06/10/2024,South,Services,14.0,£59.88,No,
+ORD-000221,Riley Marlow,customer220@example.com,05/09/2024,South,Services,2.0,£228.59,Yes,
+ORD-000141,Riley Hollis,customer140@example.com,27/11/2024,South,Services,3.0,"£1,114.43",No,
+ORD-000358,Morgan Calder,customer357@example.com,31/03/2024,SOUTH,Hardware,14.0,£109.99,No,Customer asked for delivery updates by email
+ORD-000723,Casey Marlow,customer722@example.com,24/04/2024,North,Training,14.0,£300.70,Yes,
+ORD-001158,Jamie Marlow,customer1157@example.com,19/07/2024,SOUTH,Training,6.0,"£1,339.17",Yes,
+ORD-000262,Sam Hollis,customer261@example.com,02/08/2024,East,Hardware,1.0,£183.58,Yes,
+ORD-001303,Jordan Brook,customer1302@example.com,28/09/2024,South,Services,1.0,£484.19,No,Customer asked for delivery updates by email
+ORD-000899,Casey Fenwick,customer898@example.com,07/02/2025,East,Software,3.0,£160.30,No,
+ORD-001104,Jordan Hollis,customer1103@example.com,26/12/2024,East,Hardware,,£130.93,No,
+ORD-000196,Alex Hollis,customer195@example.com,28/10/2024,North,Software,3.0,£400.83,No,Customer asked for delivery updates by email
+ORD-000116,Morgan Hollis,customer115@example.com,20/03/2025,South,Software,19.0,£36.36,No,
+ORD-001076,Jamie Marlow,customer1075@example.com,22/04/2024,North,Hardware,8.0,£221.44,No,
+ORD-001074,Sam Calder,customer1073@example.com,23/04/2024,North,Software,16.0,£290.14,No,
+ORD-000719,Taylor Hollis,customer718@example.com,17/05/2024,West,Services,3.0,£234.15,Yes,Customer asked for delivery updates by email
+ORD-001473,Casey Brook,customer1472@example.com,22/06/2024,South,Software,18.0,£212.62,Yes,Customer asked for delivery updates by email
+ORD-001209,Jordan Calder,customer1208@example.com,20/06/2024,East,Hardware,,£965.58,No,
+ORD-001370,Jordan Brook,customer1369@example.com,11/05/2025,South,Training,16.0,£233.29,Yes,Customer asked for delivery updates by email
+ORD-000359,Jamie Brook,customer358@example.com,15/05/2025,North,Training,10.0,£147.50,No,
+ORD-001061,Morgan Hollis,customer1060@example.com,26/02/2024,West,Training,4.0,£523.15,Yes,
+ORD-001020,Casey Brook,customer1019@example.com,20/02/2024,East,Hardware,14.0,£195.26,Yes,
+ORD-001001,Casey Marlow,customer1000@example.com,30/10/2024,SOUTH,Hardware,11.0,£89.00,No,Customer asked for delivery updates by email
+ORD-000936,Sam Ashford,customer935@example.com,04/02/2024,South,Software,15.0,£509.91,Yes,
+ORD-000755,Taylor Ashford,customer754@example.com,22/06/2024,north ,Software,3.0,£183.68,No,Customer asked for delivery updates by email
+ORD-000421,Alex Fenwick,customer420@example.com,14/06/2024,South,Training,12.0,£158.71,No,
+ORD-000150,Morgan Marlow,customer149@example.com,17/03/2024,West,Software,11.0,£267.77,Yes,
+ORD-000010,Alex Calder,customer9@example.com,15/06/2024,North,Services,6.0,£340.05,Yes,
+ORD-001070,Morgan Hollis,customer1069@example.com,18/06/2024,North,Training,19.0,£467.15,No,
+ORD-001120,Alex Calder,customer1119@example.com,18/08/2024,West,Software,5.0,£301.93,No,Customer asked for delivery updates by email
+ORD-001452,Riley Brook,customer1451@example.com,03/10/2024,South,Services,10.0,£238.77,No,
+ORD-000535,Taylor Hollis,customer534@example.com,29/03/2024,West,Services,13.0,£56.34,No,
+ORD-000549,Alex Calder,customer548@example.com,03/03/2024,South,Training,9.0,£127.12,No,
+ORD-000299,Alex Hollis,customer298@example.com,24/10/2024,North,Services,11.0,£156.34,Yes,
+ORD-000977,Casey Brook,customer976@example.com,26/03/2024,West,Services,1.0,£222.46,Yes,Customer asked for delivery updates by email
+ORD-001315,Riley Fenwick,customer1314@example.com,21/07/2024,West,Services,15.0,£139.64,Yes,Customer asked for delivery updates by email
+ORD-001338,Jordan Hollis,customer1337@example.com,21/03/2024,South,Training,7.0,£315.29,Yes,
+ORD-000123,Taylor Hollis,customer122@example.com,04/03/2025,South,Software,6.0,£90.80,No,Customer asked for delivery updates by email
+ORD-001400,Morgan Ashford,customer1399@example.com,16/04/2024,West,Services,19.0,£38.54,Yes,
+ORD-001361,Sam Brook,customer1360@example.com,22/06/2024,East,Software,3.0,£458.16,No,Customer asked for delivery updates by email
+ORD-001160,Riley Calder,customer1159@example.com,29/07/2024,SOUTH,Hardware,2.0,£111.22,Yes,Customer asked for delivery updates by email
+ORD-001407,Alex Fenwick,customer1406@example.com,03/04/2024,East,Services,6.0,£281.39,Yes,Customer asked for delivery updates by email
+ORD-000710,Morgan Fenwick,customer709@example.com,14/10/2024,South,Services,3.0,£77.63,No,
+ORD-001387,Jordan Calder,customer1386@example.com,30/05/2024,East,Training,12.0,£238.69,Yes,Customer asked for delivery updates by email
+ORD-000770,Riley Calder,customer769@example.com,18/08/2024,West,Services,12.0,£69.88,No,
+ORD-000089,Jamie Calder,customer88@example.com,24/09/2024,North,Services,14.0,£282.60,Yes,
+ORD-001454,Riley Ashford,customer1453@example.com,01/05/2024,West,Software,2.0,£352.97,No,Customer asked for delivery updates by email
+ORD-001033,Morgan Hollis,customer1032@example.com,12/09/2024,north ,Software,19.0,£124.88,Yes,
+ORD-000098,Casey Calder,customer97@example.com,12/01/2024,East,Software,16.0,£216.93,No,
+ORD-001499,Jordan Calder,customer1498@example.com,11/01/2025,West,Hardware,3.0,£307.29,Yes,
+ORD-000349,Casey Brook,customer348@example.com,21/05/2024,North,Training,8.0,£518.82,Yes,
+ORD-000510,Morgan Brook,customer509@example.com,05/05/2024,East,Software,4.0,£130.40,No,Customer asked for delivery updates by email
+ORD-000212,Riley Brook,customer211@example.com,27/06/2024,North,Services,11.0,£152.26,Yes,
+ORD-000704,Alex Hollis,customer703@example.com,08/02/2025,East,Services,6.0,£204.22,Yes,Customer asked for delivery updates by email
+ORD-000747,Jamie Hollis,customer746@example.com,28/02/2024,East,Software,15.0,£733.18,Yes,
+ORD-001046,Alex Brook,customer1045@example.com,30/12/2024,East,Software,14.0,£87.39,Yes,
+ORD-000940,Casey Fenwick,customer939@example.com,10/01/2025,North,Hardware,,£281.42,Yes,
+ORD-001462,Jamie Fenwick,customer1461@example.com,09/07/2024,South,Hardware,15.0,£420.57,No,
+ORD-000693,Casey Calder,customer692@example.com,23/04/2024,North,Hardware,9.0,£183.85,Yes,
+ORD-001405,Alex Marlow,customer1404@example.com,28/01/2025,North,Software,9.0,£245.54,No,Customer asked for delivery updates by email
+ORD-000479,Taylor Calder,customer478@example.com,17/01/2025,South,Services,15.0,£561.67,No,
+ORD-000492,Jordan Brook,customer491@example.com,17/11/2024,South,Hardware,,£182.27,No,Customer asked for delivery updates by email
+ORD-000842,Casey Calder,customer841@example.com,07/09/2024,West,Training,9.0,£120.61,Yes,
+ORD-001071,Jamie Fenwick,customer1070@example.com,05/12/2024,South,Software,11.0,£242.92,No,
+ORD-000365,Casey Fenwick,customer364@example.com,14/01/2025,North,Software,4.0,£873.95,Yes,
+ORD-000297,Casey Marlow,customer296@example.com,06/03/2025,West,Services,12.0,£282.76,Yes,Customer asked for delivery updates by email
+ORD-000050,Morgan Marlow,customer49@example.com,18/06/2025,South,Services,10.0,£266.33,Yes,Customer asked for delivery updates by email
+ORD-000225,Jordan Fenwick,customer224@example.com,30/01/2025,East,Services,10.0,£71.35,Yes,
+ORD-001244,Taylor Ashford,customer1243@example.com,10/09/2024,North,Hardware,,£380.34,Yes,Customer asked for delivery updates by email
+ORD-001491,Sam Brook,customer1490@example.com,08/11/2024,South,Software,7.0,£178.09,Yes,
+ORD-000851,Morgan Marlow,customer850@example.com,02/06/2024,North,Hardware,7.0,£110.83,No,
+ORD-000648,Sam Calder,customer647@example.com,11/03/2025,East,Training,17.0,£70.73,Yes,
+ORD-001226,Alex Fenwick,customer1225@example.com,04/04/2025,West,Hardware,1.0,£540.82,No,Customer asked for delivery updates by email
+ORD-000563,Sam Calder,customer562@example.com,26/04/2025,South,Hardware,6.0,£133.67,Yes,Customer asked for delivery updates by email
+ORD-000623,Riley Marlow,customer622@example.com,16/09/2024,South,Training,6.0,£47.87,Yes,Customer asked for delivery updates by email
+ORD-000415,Sam Calder,customer414@example.com,21/12/2024,South,Training,4.0,£474.04,No,
+ORD-001088,Alex Fenwick,customer1087@example.com,28/10/2024,South,Hardware,13.0,£141.50,No,Customer asked for delivery updates by email
+ORD-000805,Casey Hollis,customer804@example.com,17/08/2024,South,Software,11.0,£288.70,Yes,
+ORD-000605,Taylor Ashford,customer604@example.com,18/04/2024,East,Hardware,11.0,£123.11,Yes,
+ORD-001270,Taylor Fenwick,customer1269@example.com,01/10/2024,North,Training,14.0,£737.45,Yes,
+ORD-000443,Alex Brook,customer442@example.com,23/05/2025,North,Hardware,1.0,£356.65,No,
+ORD-001432,Riley Ashford,customer1431@example.com,16/02/2025,South,Software,10.0,£164.00,No,Customer asked for delivery updates by email
+ORD-001025,Casey Marlow,customer1024@example.com,06/09/2024,north ,Services,1.0,£513.46,No,
+ORD-000540,Taylor Calder,customer539@example.com,06/03/2025,North,Software,14.0,£60.31,Yes,
+ORD-000768,Sam Calder,customer767@example.com,17/02/2025,unknown,Software,11.0,£333.66,Yes,
+ORD-000763,Casey Brook,customer762@example.com,22/09/2024,North,Training,10.0,£31.37,No,Customer asked for delivery updates by email
+ORD-000869,Sam Ashford,customer868@example.com,19/03/2024,North,Services,10.0,£141.39,No,
+ORD-000690,Riley Marlow,customer689@example.com,26/03/2025,East,Software,4.0,£55.33,No,
+ORD-000188,Taylor Ashford,customer187@example.com,04/05/2024,East,Software,6.0,£226.57,Yes,
+ORD-000407,Taylor Fenwick,customer406@example.com,15/09/2024,South,Hardware,2.0,£410.58,No,
+ORD-001012,Casey Ashford,customer1011@example.com,08/10/2024,South,Software,6.0,£53.32,No,
+ORD-001173,Jordan Ashford,customer1172@example.com,24/04/2024,West,Services,14.0,£264.92,Yes,
+ORD-000752,Morgan Fenwick,customer751@example.com,16/04/2025,West,Services,6.0,£322.50,Yes,Customer asked for delivery updates by email
+ORD-001051,Taylor Ashford,customer1050@example.com,14/03/2025,West,Services,3.0,"£1,064.89",Yes,
+ORD-000462,Alex Hollis,customer461@example.com,30/12/2024,South,Services,10.0,£236.77,Yes,Customer asked for delivery updates by email
+ORD-000671,Morgan Fenwick,customer670@example.com,19/03/2025,unknown,Training,1.0,£428.99,No,Customer asked for delivery updates by email
+ORD-000656,Alex Marlow,customer655@example.com,11/06/2025,West,Services,16.0,£398.37,No,
+ORD-000786,Sam Ashford,customer785@example.com,27/10/2024,North,Hardware,16.0,£30.72,Yes,Customer asked for delivery updates by email
+ORD-001084,Taylor Fenwick,customer1083@example.com,28/03/2025,West,Hardware,11.0,£136.49,Yes,
+ORD-000715,Jordan Calder,customer714@example.com,01/04/2025,East,Services,11.0,£240.15,No,
+ORD-001351,Riley Marlow,customer1350@example.com,31/05/2025,South,Software,14.0,£565.75,Yes,Customer asked for delivery updates by email
+ORD-000425,Riley Ashford,customer424@example.com,14/05/2024,South,Training,12.0,£248.79,Yes,
+ORD-000044,Jamie Marlow,customer43@example.com,15/03/2024,SOUTH,Services,9.0,£148.01,Yes,
+ORD-000662,Morgan Brook,customer661@example.com,25/04/2024,South,Hardware,12.0,£648.32,No,
+ORD-000636,Riley Fenwick,customer635@example.com,08/11/2024,North,Services,17.0,£114.88,No,
+ORD-000529,Jordan Brook,customer528@example.com,17/07/2024,West,Software,8.0,£508.65,Yes,Customer asked for delivery updates by email
+ORD-000988,Jamie Calder,customer987@example.com,14/01/2025,South,Hardware,12.0,£308.13,Yes,
+ORD-000219,Jordan Ashford,customer218@example.com,07/03/2024,north ,Software,18.0,£109.89,Yes,
+ORD-000821,Casey Ashford,customer820@example.com,29/04/2024,North,Services,1.0,£575.79,Yes,
+ORD-001280,Jamie Brook,customer1279@example.com,18/09/2024,South,Software,15.0,£15.75,Yes,
+ORD-001470,Jordan Calder,customer1469@example.com,17/05/2024,North,Hardware,,£262.19,Yes,
+ORD-000856,Morgan Brook,customer855@example.com,20/09/2024,East,Hardware,1.0,£47.01,Yes,Customer asked for delivery updates by email
+ORD-000610,Alex Brook,customer609@example.com,26/07/2024,South,Hardware,16.0,£61.22,No,
+ORD-000486,Jordan Calder,customer485@example.com,30/05/2024,South,Hardware,10.0,£260.13,No,
+ORD-001150,Sam Calder,customer1149@example.com,02/03/2024,East,Training,13.0,£635.03,No,
+ORD-001018,Jordan Calder,customer1017@example.com,30/06/2024,South,Hardware,13.0,£203.17,No,
+ORD-001086,Jamie Calder,customer1085@example.com,18/06/2025,East,Services,17.0,£238.61,No,Customer asked for delivery updates by email
+ORD-000082,Riley Marlow,customer81@example.com,07/05/2024,unknown,Hardware,15.0,"£7,236.25",Yes,
+ORD-000325,Jordan Marlow,customer324@example.com,16/08/2024,unknown,Software,7.0,£65.86,No,
+ORD-001410,Riley Hollis,customer1409@example.com,24/06/2024,north ,Software,15.0,£285.60,Yes,
+ORD-001081,Jamie Marlow,customer1080@example.com,30/11/2024,West,Software,2.0,"£1,164.44",No,Customer asked for delivery updates by email
+ORD-000020,Jordan Marlow,customer19@example.com,18/01/2024,West,Training,7.0,£367.47,Yes,Customer asked for delivery updates by email
+ORD-000455,Casey Fenwick,customer454@example.com,30/05/2024,West,Training,6.0,£110.26,No,
+ORD-001111,Sam Ashford,customer1110@example.com,10/03/2024,East,Services,15.0,£434.71,No,
+ORD-000839,Jordan Brook,customer838@example.com,22/03/2024,North,Services,4.0,"£3,102.48",Yes,
+ORD-000759,Jamie Ashford,customer758@example.com,20/09/2024,East,Software,1.0,£212.68,Yes,
+ORD-001341,Jordan Calder,customer1340@example.com,27/06/2024,North,Software,7.0,£547.40,Yes,
+ORD-000035,Jamie Hollis,customer34@example.com,13/07/2024,West,Software,17.0,£732.41,No,Customer asked for delivery updates by email
+ORD-000809,Sam Calder,customer808@example.com,03/07/2024,SOUTH,Services,18.0,£285.55,Yes,
+ORD-001163,Alex Marlow,customer1162@example.com,04/10/2024,East,Software,14.0,£403.62,Yes,
+ORD-000905,Jamie Fenwick,customer904@example.com,08/03/2024,West,Services,,£244.52,No,
+ORD-000801,Morgan Marlow,customer800@example.com,02/01/2025,unknown,Software,3.0,£127.24,Yes,
+ORD-000097,Alex Ashford,customer96@example.com,16/07/2024,West,Services,11.0,£181.44,Yes,Customer asked for delivery updates by email
+ORD-001108,Jordan Ashford,customer1107@example.com,07/02/2024,West,Software,13.0,£82.88,Yes,
+ORD-000447,Riley Hollis,customer446@example.com,05/03/2024,North,Training,7.0,£136.11,No,Customer asked for delivery updates by email
+ORD-000475,Taylor Fenwick,customer474@example.com,09/12/2024,East,Software,14.0,£769.57,No,Customer asked for delivery updates by email
+ORD-000367,Jamie Calder,customer366@example.com,06/03/2024,South,Services,10.0,£273.09,Yes,Customer asked for delivery updates by email
+ORD-001475,Casey Calder,customer1474@example.com,06/02/2025,South,Software,13.0,£147.16,No,Customer asked for delivery updates by email
+ORD-000761,Sam Calder,customer760@example.com,26/10/2024,East,Services,13.0,£256.10,No,Customer asked for delivery updates by email
+ORD-000919,Riley Brook,customer918@example.com,03/02/2025,unknown,Hardware,8.0,£972.81,No,
+ORD-001426,Morgan Marlow,customer1425@example.com,20/06/2025,East,Software,13.0,£452.38,Yes,
+ORD-000760,Morgan Calder,customer759@example.com,04/01/2024,SOUTH,Training,17.0,£134.86,No,Customer asked for delivery updates by email
+ORD-000393,Casey Hollis,customer392@example.com,24/05/2024,North,Software,18.0,£169.25,No,
+ORD-001296,Alex Marlow,customer1295@example.com,21/07/2024,South,Software,4.0,£578.49,Yes,
+ORD-000507,Riley Calder,customer506@example.com,16/04/2025,East,Hardware,3.0,£547.16,Yes,
+ORD-000435,Alex Marlow,customer434@example.com,28/01/2024,SOUTH,Services,9.0,£99.24,Yes,Customer asked for delivery updates by email
+ORD-000649,Alex Ashford,customer648@example.com,28/05/2024,North,Training,12.0,£20.17,No,Customer asked for delivery updates by email
+ORD-000943,Jamie Marlow,customer942@example.com,28/02/2024,West,Training,18.0,£113.95,No,
+ORD-001232,Riley Brook,customer1231@example.com,08/11/2024,South,Training,14.0,£79.98,No,
+ORD-001344,Taylor Fenwick,customer1343@example.com,21/06/2025,North,Software,18.0,£258.64,No,Customer asked for delivery updates by email
+ORD-001166,Jordan Hollis,customer1165@example.com,09/11/2024,North,Services,11.0,£346.54,Yes,Customer asked for delivery updates by email
+ORD-000133,Jamie Calder,customer132@example.com,11/03/2025,North,Software,10.0,£264.88,Yes,Customer asked for delivery updates by email
+ORD-001075,Jamie Brook,customer1074@example.com,24/07/2024,South,Software,5.0,£73.33,No,Customer asked for delivery updates by email
+ORD-000973,Sam Marlow,customer972@example.com,31/03/2025,East,Software,4.0,£63.83,Yes,
+ORD-001263,Riley Ashford,customer1262@example.com,31/03/2025,North,Services,11.0,£888.84,Yes,Customer asked for delivery updates by email
+ORD-000451,Sam Calder,customer450@example.com,22/11/2024,West,Software,17.0,£777.80,Yes,Customer asked for delivery updates by email
+ORD-000032,Taylor Brook,customer31@example.com,10/07/2024,North,Services,12.0,£428.35,Yes,Customer asked for delivery updates by email
+ORD-000122,Riley Fenwick,customer121@example.com,24/04/2025,West,Software,17.0,£786.18,Yes,Customer asked for delivery updates by email
+ORD-001236,Jordan Ashford,customer1235@example.com,13/10/2024,North,Software,18.0,£26.77,Yes,
+ORD-001376,Alex Marlow,customer1375@example.com,14/01/2025,West,Software,10.0,£163.32,Yes,
+ORD-001479,Alex Marlow,customer1478@example.com,04/03/2024,South,Training,14.0,£209.67,No,
+ORD-001327,Casey Marlow,customer1326@example.com,19/05/2024,East,Services,17.0,£713.25,No,
+ORD-001113,Alex Brook,customer1112@example.com,26/03/2024,West,Software,3.0,"£1,671.70",No,
+ORD-001350,Jamie Fenwick,customer1349@example.com,14/07/2024,West,Hardware,9.0,£158.18,No,
+ORD-001348,Alex Calder,customer1347@example.com,19/09/2024,East,Software,17.0,£552.72,No,Customer asked for delivery updates by email
+ORD-000256,Riley Calder,customer255@example.com,17/05/2024,West,Software,16.0,£336.51,No,
+ORD-000893,Taylor Calder,customer892@example.com,04/01/2025,East,Training,2.0,£576.27,Yes,
+ORD-000360,Sam Hollis,customer359@example.com,23/12/2024,South,Software,2.0,£227.04,Yes,Customer asked for delivery updates by email
+ORD-000052,Casey Fenwick,customer51@example.com,07/02/2024,North,Services,15.0,£498.42,No,Customer asked for delivery updates by email
+ORD-000876,Jamie Brook,customer875@example.com,15/05/2024,unknown,Services,11.0,£170.19,Yes,Customer asked for delivery updates by email
+ORD-000939,Casey Ashford,customer938@example.com,04/04/2025,South,Services,8.0,£458.35,No,
+ORD-000773,Taylor Brook,customer772@example.com,27/11/2024,West,Services,7.0,£367.41,Yes,
+ORD-001127,Alex Marlow,customer1126@example.com,16/04/2024,South,Software,,"£1,080.99",Yes,Customer asked for delivery updates by email
+ORD-001220,Jamie Ashford,customer1219@example.com,28/09/2024,East,Hardware,17.0,£903.21,Yes,
+ORD-000680,Jamie Marlow,customer679@example.com,25/03/2025,North,Software,8.0,£778.82,No,
+ORD-000806,Casey Marlow,customer805@example.com,16/03/2025,North,Training,16.0,£587.67,No,
+ORD-000125,Alex Hollis,customer124@example.com,16/06/2025,South,Software,,£70.77,Yes,
+ORD-000405,Jordan Ashford,customer404@example.com,15/03/2025,South,Services,1.0,"£1,197.96",Yes,
+ORD-000731,Casey Brook,customer730@example.com,02/02/2024,East,Hardware,,£162.64,No,Customer asked for delivery updates by email
+ORD-001312,Alex Fenwick,customer1311@example.com,17/06/2025,SOUTH,Services,1.0,£200.84,No,
+ORD-000832,Casey Calder,customer831@example.com,22/03/2025,South,Services,13.0,£96.89,No,
+ORD-001072,Taylor Marlow,customer1071@example.com,02/10/2024,West,Software,18.0,£752.61,Yes,Customer asked for delivery updates by email
+ORD-000726,Casey Brook,customer725@example.com,14/10/2024,East,Software,14.0,£393.63,Yes,Customer asked for delivery updates by email
+ORD-000588,Jamie Marlow,customer587@example.com,04/01/2024,East,Software,8.0,£96.88,Yes,Customer asked for delivery updates by email
+ORD-000608,Jamie Calder,customer607@example.com,14/06/2024,South,Training,15.0,£104.90,Yes,
+ORD-000434,Taylor Fenwick,customer433@example.com,02/09/2024,West,Hardware,1.0,£385.98,Yes,Customer asked for delivery updates by email
+ORD-000675,Riley Calder,customer674@example.com,30/07/2024,East,Services,16.0,£876.07,No,
+ORD-001288,Jamie Fenwick,customer1287@example.com,20/06/2024,South,Hardware,9.0,£127.31,Yes,Customer asked for delivery updates by email
+ORD-000361,Riley Brook,customer360@example.com,15/05/2024,SOUTH,Training,1.0,£160.18,No,Customer asked for delivery updates by email
+ORD-001100,Taylor Ashford,customer1099@example.com,02/01/2024,East,Hardware,18.0,£163.69,Yes,Customer asked for delivery updates by email
+ORD-000467,Taylor Marlow,customer466@example.com,21/03/2025,West,Services,13.0,£26.10,Yes,
+ORD-000300,Morgan Calder,customer299@example.com,16/01/2025,North,Software,9.0,£178.49,No,Customer asked for delivery updates by email
+ORD-000494,Jordan Calder,customer493@example.com,19/02/2024,South,Services,19.0,£537.19,No,
+ORD-000528,Alex Marlow,customer527@example.com,26/09/2024,South,Services,6.0,£256.27,No,
+ORD-001193,Jordan Marlow,customer1192@example.com,04/04/2024,north ,Hardware,3.0,£169.29,No,Customer asked for delivery updates by email

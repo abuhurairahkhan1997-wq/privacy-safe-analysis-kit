@@ -1,0 +1,50 @@
+# ------------------------------------------------------------
+# PRIVACY PROTECTION - never commit data or outputs
+# ------------------------------------------------------------
+
+# Data files of any kind
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.json
+*.pptx
+*.png
+
+# Kit outputs
+profiler_output/
+synthetic_data/
+outputs_synthetic/
+outputs_real/
+outputs_synthetic_r/
+outputs_real_r/
+PRIVATE_*
+
+# Allow the fictional demo dataset only
+!example_data/
+!example_data/demo_dataset.csv
+!example_data/demo_multi_table.xlsx
+!example_data/demo_healthcare.xlsx
+
+# Allow the automated test workflow
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+
+# ------------------------------------------------------------
+# Python / R / editors
+# ------------------------------------------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+# Privacy-Safe Analysis Kit - Python dependencies
+# Lower bounds are the oldest versions the test suite was run against
+# (see docs/VALIDATION.md). Python 3.10 or newer.
+pandas>=2.2
+numpy>=2.2
+matplotlib>=3.9
+openpyxl>=3.1
+xlrd>=2.0          # only for old .xls Excel files
+pyarrow>=25.0      # only for Parquet files
+python-pptx>=1.0
+Pillow>=12.0
+
+# Optional, for more realistic fake names:
+# faker>=19.0
+
+# For running the automated tests:
+# pytest>=7.0
